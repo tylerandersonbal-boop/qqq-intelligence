@@ -5750,13 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "e3a88391d90db126",
-      "title": "Nasdaq tumbles 4% as Nvidia leads AI sell-off, inflation and tariffs weigh on investors - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWHVMc1I4WmQzMHNxdEEyVDBSd0FLUExFX3I5MUF4YlQ5RzUxZnJ1eW5XNFktU3VvbU5Ha1VJMllIajk0c3RLRVFPZ29MYUNOMFhZMmhtTFZadU9EeFpzRkFScVJ5VlBlZy1xaUpLaTZ3RlNESFZtV2hTeXluVi1xVzBfQ0FDYTlDM2EycTJoR3o2ZUtqaDdMTEhsS21FbEtuZEtELWdMUnhrMGc0bWZ2VEcwX0hmR0hHWFRPQU83NU5idjBFUldVRUhLdG1DeFJsQzhRa0tnTDAwWV9TbldJd284bTdsUnd3SUd2QVR5VUxBaGxzTGxWaA?oc=5",
-      "published": "Wed, 25 Nov 2026 16:43:00 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "bb916d7d4823e3ec",
       "title": "Nasdaq slides 4% as AI sell-off, tariff proposals rattle Wall Street - The Business Times",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMFBTUXd4bDIwWFZoOTZNMUR3UmxVTjRUaW9Vc1hNZkNrc0FjUG1uRlNuTGtNTDY1Y0w2X0FDcjNpMnk4ZV9sZXFGUkN2Y0h4RzdoYXdkLWgzbFBWeDNjR1h0cUFlZ0x4ZXROTnI4ekE2WWxONi1xU2x3REdJd0pBY21oU3EyQUxCbUpJUUlkTHNab0ZUWktRbkEwcmNub3E4REpVT0VhX2FnYWxzREE2Snhvd2NMV2w3YkNGYVhTZDNST01XdzAtb0lNQ096SDlaZmFN?oc=5",
@@ -6798,6 +6791,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUI3aXMxQzlzdTBqMHZmeERpNkN1c2poQlZpbFkyYVBiZ3ZyS0M1dGNSQ0xxLXpmQW9tWEtycklXd2ZSZ2hvUTNEQXJ2S0Utak9PLS1CT2NGRExobWF5MmVrTVI1Z0M0VW85Y1VaWTBaX0lsZHhCTGVKVFE5WWt0TWFkYWdJVXd0Rlk1dTZkVmVfdWdhYUUtT21LOVloZGV4QXdpeEJEeWNlaWdmS3dPR3hIWEhtcXdtQlV1d1R4dkNKRWVlWkE4a3JmSHdlU0I2TDBn?oc=5",
       "published": "Sat, 28 Nov 2026 13:37:53 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "7a457f2204cfc961",
+      "title": "Stock market corrections, the US consumer and Fed policy - Livewire Markets",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjAyckNUYnNFODJwZGMxeGVSSFVpdXY2Q0V3bW1YZ1lDQ29Fc0RyZXJjalVGWW4tME85cnNEVWdfbk81Q1JpNnk0M2FLTExFYmFkeEZkM3Y0eVBNamVYamVnMnBkb2kySk00QW9NTldTQnFvQ1BXSUExSXlhd1hzRVd2ODJaVWJPWEtEcy1ULWVOb3N6LUp6Wg?oc=5",
+      "published": "Thu, 26 Nov 2026 20:49:47 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -8578,9 +8578,9 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-28T16:26:54.026312+00:00",
+    "updated_utc": "2026-11-28T17:18:12.621261+00:00",
     "market": "ok",
-    "news": "unavailable",
+    "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
