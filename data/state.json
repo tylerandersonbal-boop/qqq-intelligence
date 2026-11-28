@@ -8578,9 +8578,9 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-28T15:35:24.929457+00:00",
+    "updated_utc": "2026-11-28T16:26:54.026312+00:00",
     "market": "ok",
-    "news": "ok",
+    "news": "unavailable",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
