@@ -5750,13 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "8547b0275d2c9fe6",
-      "title": "Stock Market Today (Nov 25, 2026): Nasdaq Trims Losses, Gold Price Falls, Brent Oil $91 - Eurasia Business News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2RjT2JadEU4U2dETV94OG43V0ZnZElweC1GeElfVUkzemF2RU5Yb3ZaVDVUeWFmeDhva0Ntb3JrR2NlcmlteWdja3JadnpCNFp3eXRmR0U3Z1JtaXBpLW9NWllTWTJyeW9Sc1lVNFBmS1FVWlgzMnVHdExvR0hrU1liVVNvaExYbWE3SUszRFdSNl9nTURIU3dKei1LU3dhanFmTmV0aTBOOFFxekY5OW5zSS1sX3IxR1R6MV9kbzRCUQ?oc=5",
-      "published": "Wed, 25 Nov 2026 22:13:37 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "e294ba0788b87464",
       "title": "Hot Inflation Plus New Section 301 Tariffs Send Nasdaq Down Nearly 4% Intraday; Nvidia Plunges Over 8% - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81aXNJVkwwX0FHeHkySUlKQ2lWOGlQVFhjTF9VTVViUnpIUDhIMU95SDFibWplMHVzVDJQbEhBNF9NOC1fZEptY0t6S1BCREpnQlhvaUJQNGJjbk0zZ0luMkJGYjVBMnhSc0V1RWwtVnBSWlh3Vnc?oc=5",
@@ -6797,6 +6790,13 @@
       "title": "VOO and VGT Cost Almost the Same. They Behave Very Differently. - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEk2MzVjUUR0UUpIeUluM09uMHE3Y3FQdGc0UFJNc0lCeTBkREJZYVZHck9JWDlUX1I1VWNQVF9ieENhaDdXN3hVVW1pQUQwcTBNN2hkWU92dTZORnI1bzVXZWZkZWpWaFJhTzNLS2x6bnNReFlVX3BvTG13dkVlU0Z0NFlNNmFvMUJpanQ4d180WFE?oc=5",
       "published": "Sat, 28 Nov 2026 19:41:02 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "035de21a2461cf74",
+      "title": "VOO and VGT Cost Almost the Same. They Behave Very Differently. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTV9KaTMzY1FWcDBsWDYzQjdNcWdZWUlRemlycHZ0LS1mYTVQN01VNXR4Nm5JRjNGajItUW95amgxSzlMQ0lYU0NJb0tZMnBVejdfWWtBNk9WemxuTjdZa08wTHlEUHVRQkZJdUtFMzF5RkJXWWg1NTRvNDBiSnRLZUlGcXZydlFlSEJVTVRWa2o5YTA?oc=5",
+      "published": "Sat, 28 Nov 2026 20:39:02 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-28T21:20:54.243809+00:00",
+    "updated_utc": "2026-11-28T22:08:06.378724+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
