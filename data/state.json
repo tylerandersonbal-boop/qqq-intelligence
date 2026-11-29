@@ -5750,13 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "0fe169ce32784b74",
-      "title": "Apple Is November's Mag7 Winner \u2014 Nvidia Takes The Biggest Hit - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREFyRVJWQTg4ZEgwUUItc0wya2xoLW9JYXBLcm5LTzNZVHRubVFtUnVNdGF2Q3Y4ODNNU1Z2ZHBBdWFfbXhYOHQyZmlJMjdBVTk2UElYZ1ZhaGxsT3JiTlVoWUlLT2hMRmRYUlNnZ2p0WVhjOVhTemZDeS0xaGtCRUVkaHBhajk5dmF5UUN3NnM2RVBlZzNvVUFqd28ydDRx?oc=5",
-      "published": "Thu, 26 Nov 2026 07:32:00 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "ac632bd0906590d2",
       "title": "Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREd0RUx1TTJiVHRreUdrdTRYNk5HdVNmMFp4SURfa3c2S1NmalFseWJ5VnZqWkxJZ1gzR1FtZkNjZnJWRzRrU05hNUJCYVhOdGk2RzJRU1NiTVRnYXd4bThxWlhZSmpsMzlGMXZGc0lPaFo3R0FydU5fYkc0Y1c1U0pzSUY?oc=5",
@@ -6798,6 +6791,13 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwMEtwekVqWVVfOHA5UHl6bU9Vb2k0eEIxTGdyNmJ5d1FrM3lubzRpS1drX3pZV1pSU2JrNU8zVDhQdXRwWklIWHpoMlFiQUxxa21sVEQyM2hudFN3OXA5dEdsRmt4ZTE1VDUzSVN1dzd2SXFLLTJIb3ktNGs?oc=5",
       "published": "Sat, 28 Nov 2026 20:42:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "e39249f2cfb6a098",
+      "title": "Volatile stock market confronts jobs data, rate view as next tests - KELO-AM",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlE3QzFmQ1NiNm1JMldTdzEyTzItalR1VHdMdkQ4dE9uSzhwTWt4bk5HaThMbTZzOS1GWXJZbTlqMERkaVR5d0JocGw0UXBqa01LT2VXTEFrRGdJcWFTQkpKckRxak5UT00xazBOSXd6TENiZmJGN2I2X085TEliM1FCTVFzRkdOTUNXaGF5a3NleUQtci15VQ?oc=5",
+      "published": "Fri, 27 Nov 2026 15:57:40 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-29T11:25:15.669145+00:00",
+    "updated_utc": "2026-11-29T12:15:10.027945+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
