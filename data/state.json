@@ -5750,13 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "ac632bd0906590d2",
-      "title": "Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREd0RUx1TTJiVHRreUdrdTRYNk5HdVNmMFp4SURfa3c2S1NmalFseWJ5VnZqWkxJZ1gzR1FtZkNjZnJWRzRrU05hNUJCYVhOdGk2RzJRU1NiTVRnYXd4bThxWlhZSmpsMzlGMXZGc0lPaFo3R0FydU5fYkc0Y1c1U0pzSUY?oc=5",
-      "published": "Thu, 26 Nov 2026 14:58:45 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "87eb052c401c5b22",
       "title": "Michael Burry Makes Surprising Pivot on Stock Market - TradingView",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWNMMXZfcUhJcUV4RXhaRVhDRVpmVmdzYTRZc3ZBbi1IbkdNNkhkZUZkMjd3cFdtMk4ySVlzLUJNUXg2TWRmX2NzcnNqSGlTbEdMeG9aZlF2T1d5a2JIN3ZZb2FzelRlY3VheTNLa2N3a0lTV2RuVlRiVmJlLTVXcUowUzJXX3V1dUZxVUtoc00xZ3VrYVQyY09KSzFGanRhT1NVRkRVNVlaSllhbkhqcXNR?oc=5",
@@ -6798,6 +6791,13 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlE3QzFmQ1NiNm1JMldTdzEyTzItalR1VHdMdkQ4dE9uSzhwTWt4bk5HaThMbTZzOS1GWXJZbTlqMERkaVR5d0JocGw0UXBqa01LT2VXTEFrRGdJcWFTQkpKckRxak5UT00xazBOSXd6TENiZmJGN2I2X085TEliM1FCTVFzRkdOTUNXaGF5a3NleUQtci15VQ?oc=5",
       "published": "Fri, 27 Nov 2026 15:57:40 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "cdc7535416f502f8",
+      "title": "QQQ\u2019s Ten Major Drawdowns Show How Technology Narratives Break - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VdlJCc1dzb0piNnNBTkRGdGs2cGZYZWFkUl9XelBpNjl1eW9nQzZzVEd3VUcyang1ZUhsb1dPRWJIZGdXSldnZTQzVGc1RmR6T2duTGVjMlU?oc=5",
+      "published": "Sat, 28 Nov 2026 00:37:00 GMT",
+      "topic": "QQQ Nasdaq 100"
     }
   ],
   "candles": [
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-29T12:15:10.027945+00:00",
+    "updated_utc": "2026-11-29T13:21:48.312415+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
