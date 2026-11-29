@@ -5750,27 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "721b217835ef394b",
-      "title": "PCE Inflation Hits 3.8% as Expected, Q3 GDP Growth Revised Up to 4.3% - Tesla (NASDAQ:TSLA) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOE9qeDB4aXhub3VDbHZ6MVQyN2E0OUNVc3p1YjNXUF83UjRpWTNXOXlqMnh0NV9mQ1lZUzNpd2stWGZlLXpXdFROTUZTYlhrajF5bXVZY1Jkb1ZVRnJINl93SU50TFdHbWpWbG8wbUxjSVR3OE03Tmo2YW9SQjJ3VHVUT2MxMkRnRC11bC01OFh5SFVqV29jeEh1Y3lhLWZGUnVJbWR3?oc=5",
-      "published": "Wed, 25 Nov 2026 15:01:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "8bcdf655bb82a3fb",
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "published": "Sat, 28 Nov 2026 00:46:20 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "de1a7f2aaafb3e3a",
-      "title": "Stock Futures Rebound as Nasdaq 100 Futures Jump 1.8% - Gotrade",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUJfeURpdV95Mk5tUTJjaU03SjN3WHF1eHdGZFpLLVl5Y2hkaTk5ZU5ZX19NcHUtV1hmZ2Z4ZlA5aFUwVElfZnRMUUk4WVZObWFRMkRYdUJrZENiX3k1R09reDdCazRONmhXTzJYb3p3ZnRUV09Nb3psTDdjcFhPRUloRTlmaUZV?oc=5",
-      "published": "Fri, 27 Nov 2026 06:41:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
       "id": "7e734c08921b24de",
       "title": "QQQ Nov 2026 587.000 call (QQQ261125C00587000) stock price, news, quote and history - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZMm53bkg2VlR5YVNTSU9IaWFJWVVYekNFNTNiem1GdVAtOVFoQ3liTVJIdTREclB5MmlCN2Nua3dCMUNiNUZDRnJMSUxsSy05bUZBUlctQ3U2MmNDdF95ZExhTWc?oc=5",
@@ -6797,6 +6776,27 @@
       "title": "Tech Rout Deepens as Nasdaq Nears Correction: AI Skepticism and Political Shifts Trigger Sharp Sell-Off - Vocal",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMC1vcmVJMkdncDBVMFJyaERkTkFkS0NUUUxCYWdVNTRGZ29acmowVVhVTXRNX1l0eHpfWGV2aHAxTHk5c2dDeDBFQnVOQ29yVThRdFUwcXJPTG02Zk5CdmEtUFY2dGVGMVV2eWxjQmh0bVg2YUNReEtyd2VPWm5XYjJYOUFwWmxTU0tkckE0VDhpbGc3ODZIV1dSZFB5SlFhcWI1RXNKRTdkdVROcVFwOVZhR3lrT3lCaENVY2pIcjlDRGM?oc=5",
       "published": "Sun, 29 Nov 2026 07:05:39 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "3d7c466614b8acf5",
+      "title": "TQQQ vs. SOXL: Which 3X High-Growth Leveraged ETF Is Right for You? - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG95TjA3amgya3JSTVpFSEZLaGt2X2FDc3R5MUFuWFUyeHo4T1NlVmhVUkQzdDhXYlJoWDhrcEZacjBzYkxDaXdzNFVmWWNINFJUTm5fVlFTbmtNRllyVk9lZXdva05kYnh3OUZXa3JRTU9ZSXhPeUxPa3JXRFpjM201UUxQZVdleGVCdWdNcFQzcjZtZnlaQjJqcUtPaXk0MzdlQVNTbjJlRGJxM2c?oc=5",
+      "published": "Sat, 28 Nov 2026 19:49:28 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "01047fa12a8b6405",
+      "title": "Nasdaq-100 slides into correction as AI doubts and inflation collide - The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQndxS2I5OXpQZzExMVFWWGtLX2l5eGlLWlh1UkRzOUFlYmVvbVdnSl9nUUg1TnNWNmQzazlpbVNlRFAtel9pc2w3Z1NQUnFqZS1PX3AzMmpkQzFsbnJiRU1DOWJhbXpLeDJ3MFNYRGtfZ0QyMjRzejc3Y3ZvS2pKakJFcnRTVUh4aVdqeWR5S2NkMGg2MDZDQ0tDSzhTMG13QnJTekhNNjFHS0ZXcEtiSA?oc=5",
+      "published": "Sun, 29 Nov 2026 23:00:00 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "1ce09abc62999dcb",
+      "title": "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+      "published": "Sun, 29 Nov 2026 16:54:14 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-29T22:21:33.797339+00:00",
+    "updated_utc": "2026-11-29T23:09:54.401365+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
