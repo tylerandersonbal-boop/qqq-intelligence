@@ -5750,20 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "7e734c08921b24de",
-      "title": "QQQ Nov 2026 587.000 call (QQQ261125C00587000) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZMm53bkg2VlR5YVNTSU9IaWFJWVVYekNFNTNiem1GdVAtOVFoQ3liTVJIdTREclB5MmlCN2Nua3dCMUNiNUZDRnJMSUxsSy05bUZBUlctQ3U2MmNDdF95ZExhTWc?oc=5",
-      "published": "Fri, 27 Nov 2026 07:09:36 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "2792a1061d2e07d1",
-      "title": "QQQ Dec 2026 595.000 put (QQQ261207P00595000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52b2J0Wld5a2JGQnhtTkRXU3cyTG1QMjZfMm1oOEFfQjVMazNHbm1janpubTNrd05XblQ2RzEtWGFUUlF0QWREUVRlYTRqelZoRFJBYWI0MzhnVnlxRVBPYzhLYlp0ZUJrVnU2Sw?oc=5",
-      "published": "Fri, 27 Nov 2026 00:33:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
       "id": "b6304fe3b5d9fba9",
       "title": "Nasdaq 100 Hasn't Swung This Hard Since April 2025, and a Fed Hike Is Next - BeInCrypto",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZ2ZscktJdkd5ekUxc1ZuOFlqMnQ1bF9QVFhqMnFRcF92cFEtU2c4Um45NmdZWEwtUlpZVUxmdDNPdEpuVld5bC1IVFJfWlNmU2pTRURTVldORVppeXhaelIzRFJoSWNGOGdrOQ?oc=5",
@@ -6797,6 +6783,20 @@
       "title": "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
       "published": "Sun, 29 Nov 2026 16:54:14 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "4d03c925d48621b6",
+      "title": "IHE ETF: Healthcare Is Beating Tech as Top Stocks Surge to All-Time High - Invesco QQQ Trust, Series 1 (N - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzlQMmdHVlRqUEh6YVRqc0ZvQXBoOGVydFdyTXMxQWpfTjFmbFc1NncwOGVCd21PLU1ZeGc1U2Q1YkZwclliUFB3YnRCanJUNnNOQUh6enFYUDJpQ3NJR1oxQkpqS1VUT3Q2WWtjN1EwQUVGVjM5UkItNGxvdUlGOHQyMkRmZUVEdm5SMDdsT2tDWms4WTViWHJSSzhLX1dBWEFmcGk4U3hPMnh2MmFIa05Ndk95RndhLVNwREJiUHhUUHNrMk9z?oc=5",
+      "published": "Sun, 29 Nov 2026 21:40:05 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "556dc9584f17bacb",
+      "title": "Dow Jones and Nasdaq Futures Extend Rebound Ahead of November NFP Report - FXLeaders",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEJuaHZ2WGZydjZlcy00VG5HR0o0a25FT3NfU0dQVC1fMExfSmphb0xia296eHFLcGR1UDZZb0w1RUlmWHEya3lMUnFQaGdKbTQ4ejkxSUlhUUl5eWtKeTAwZU96N2wtZ0I0Ull0VG5WMGxMU1dpYUdGTklXSF9BN0ZlMFJqbVNCOVRlZmwzZ1BMazd4RDVXU2tSZ29vc3M1OUtxb0pnWmNtbXJvRXVZbXhLY1RCQQ?oc=5",
+      "published": "Sun, 29 Nov 2026 23:44:01 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-29T23:09:54.401365+00:00",
+    "updated_utc": "2026-11-29T23:54:48.804900+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
