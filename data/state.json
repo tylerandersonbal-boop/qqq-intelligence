@@ -5750,20 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "97d9bef638e9eceb",
-      "title": "Microsoft Corp Share Price - MSFT, RNS News, Articles, Quotes, & Charts (NASDAQ:MSFT) - Proactive financial news",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03c0dfclBfem5nQU9DX1ItMDI0Q3NQdzJ4RmQtQkltazViVnF5QXpHS28xM3kzNVZWaS1SQTNtVnlNVkZQSnc3c3ZFRXRLUjh6cW9tM2lVUjlucTBaMmhwNkVPTnVuNW5GSDRkaUtRcDJWUQ?oc=5",
-      "published": "Thu, 26 Nov 2026 14:47:09 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "6a8a0c5acc41e5a2",
-      "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
-      "published": "Thu, 26 Nov 2026 11:57:48 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "818d14721fee4a71",
       "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
@@ -6798,6 +6784,20 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VS1pJOTd6S2NQcVNMY1R3cVJPbW5XV0dhYmRxczYzMnllb09TdEtMNjFFNUdQZzQ0ckx0NHg5V0I4dGlIS1BtNkdxVF9fcHZzeXdB?oc=5",
       "published": "Sat, 28 Nov 2026 09:46:52 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "94160730b2116236",
+      "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5",
+      "published": "Sun, 29 Nov 2026 14:02:00 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "b6d92ab4d35e62d5",
+      "title": "Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWFJd3hGSlp5YnRSeEhtQ2ZxMDlvc1FkN01BY3VnVnI4UnRYdGNpcThjWks0UFhxazA1cnd2X1pkRUVmOTZjb2QyNGtLRlE3VWtTQmJrYjFSYUpLd2Q1LVVydE5BZVh5REVLQzJmY1FUTGxscWlUOGJWZ3dxRzI0WXdrQUU3TWJtbXNTX3NpaE9WMEh0VEpNR2Y1aldIRHhmdHVDcGxKWjNVanBIcVZCTmlR?oc=5",
+      "published": "Sun, 29 Nov 2026 13:30:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
   "candles": [
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-29T15:52:07.862765+00:00",
+    "updated_utc": "2026-11-29T16:31:14.571261+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
