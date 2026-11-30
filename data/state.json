@@ -5750,13 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "662a4c30ae74585c",
-      "title": "Stock Market Today: S&P 500, Nasdaq and Dow Jones Rally on Black Friday - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGxmYzgyMUczR3JTLTI4YWduVVFST1FpNFRWNXFGakVlZW9FVndWeGtMYVp0aHp3TEExdmplRmNtZ2J0Q3M5X2ZVVXVxMkpDSXVkcjdNUXUzdWVzaXJJUDNrNlYxcHBiVnEyUHhZTXA1N05qc2RhN2FlSTllZUl4MU53NmJLVTlpckxwSGwwVkVoNGs1aWtJVWVjVFlLeGhDWU53?oc=5",
-      "published": "Fri, 27 Nov 2026 15:30:42 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "c70ee934776b9464",
       "title": "Schroders Warns: Even If the Fed Pivots to Easing, a US Stock Rebound Won't Last - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TTWJXMkxiSUp0MjU0X0tMZV85a21lUmdjSExnM0RBcndFR1dsTDVxRmNGV0xZMDdLWDN3Ym1CaWtDMElESkpRQlJKRTFDamQxZWptemZRNTlQWEtJNGdXNkdjRmw4Qjk4Tl83RnBVRWtTOHE5LUE?oc=5",
@@ -6798,6 +6791,13 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLWVMMWNYVTF0SXp0My1FZzl4LWdhOWxUQ1VCNTB4YUVMelJOMUwxWFRuZGhtRTYtQTNfb1N6RVoyN0FHZENCNUlpTnpEak1BMmVsczJCM05fLUp6TVpoTEw5MmNtVkJxZ19WTGlDRGRZTm90QTR0S2RGcnp0X3VuWXVIdkU4V25YbDQ1RmwwT1JTX0pEeEg3a1lPVW9rQ1NjNGZmemNfWVJpeUhKTXZUSmRoZm9QZHZwWXJpQjEyaEZPRGU2TzZCYlR2SU9pbVRLeHJPVHd3WWdJV18xZ0ttSA?oc=5",
       "published": "Sun, 29 Nov 2026 23:16:18 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "e5c78639bd34643d",
+      "title": "QQQ\u2019s Big Week: Bottom Or Bear-Market Rally? - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTFXeThudFFlY3dnM3pjcHV6SmstRVZYM3VTRXJxeG1VLWZGZWJOalpPN1RPYnliWE5iSDRwaTBsRmJPQVdYa25sS3ptMXA4cEV3QWt6NU9WVF91YlRKNWVfekRSM29iWlQ1a1N6cFN2LTZZdFVCX05qdE5PTGh6Zy02eVJvOVkyLWh4N244REVqZkpES0t0R2Nwa1VRbVJRbFo2MA?oc=5",
+      "published": "Mon, 30 Nov 2026 06:51:44 GMT",
+      "topic": "QQQ Nasdaq 100"
     }
   ],
   "candles": [
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-30T06:58:38.959164+00:00",
+    "updated_utc": "2026-11-30T08:42:02.065528+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
