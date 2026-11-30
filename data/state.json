@@ -6262,7 +6262,7 @@
       "origin_utc": "2026-11-30T19:45:00+00:00",
       "recorded_utc": "2026-11-30T19:52:08.086320+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 658.7000122070312,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.5882,
@@ -6291,8 +6291,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": -0.000638,
+        "direction_correct": false,
+        "evaluated_utc": "2026-11-30T20:33:59.353978+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict UP?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": -0.001531,
+            "momentum_60m": -0.000956,
+            "volatility": 0.000897,
+            "volume_ratio": 0.109
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": -0.000638
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": false
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "de0c91bfe9de4e82",
         "28ed320626776d4f",
@@ -6309,31 +6355,66 @@
         "dd4c922cb2263b49",
         "1aa11df897d55196",
         "75393aa658f32447"
+      ],
+      "entry_bar_utc": "2026-11-30T19:55:00+00:00",
+      "target_utc": "2026-11-30T20:10:00+00:00"
+    },
+    {
+      "id": "2026-11-30T20:25:00+00:00-h3",
+      "origin_utc": "2026-11-30T20:25:00+00:00",
+      "recorded_utc": "2026-11-30T20:33:59.353978+00:00",
+      "horizon_candles": 3,
+      "entry_price": null,
+      "scoring_version": "forward_v2",
+      "prediction": {
+        "up_probability_raw_shrunk": 0.5588,
+        "expected_return": 0.000896,
+        "matches": 30,
+        "direction": "UP",
+        "features": {
+          "momentum_15m": 0.000258,
+          "momentum_60m": -0.00135,
+          "volatility": 0.000801,
+          "volume_ratio": 1.057
+        }
+      },
+      "strategy_context": {
+        "status": "observed_not_predictive",
+        "rsi_14_close": 43.83,
+        "sma_10_close": 658.6746,
+        "sma_20_close": 658.9921,
+        "short_sma_above_long": false,
+        "support_20_prior_closes": 657.995,
+        "resistance_20_prior_closes": 659.79,
+        "close_breakout_above_prior_resistance": false,
+        "close_breakdown_below_prior_support": false,
+        "relative_volume_20": 0.187,
+        "vwap": null,
+        "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
+        "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
+      },
+      "outcome": null,
+      "why": [],
+      "news_snapshot_ids": [
+        "e3f76cd75af6eda2",
+        "28ed320626776d4f",
+        "e5c78639bd34643d",
+        "5821d343f6579dd8",
+        "0761127987571390",
+        "7ef26a611e6aa75c",
+        "bd2110b6a5328c30",
+        "bf6e8a568999f450",
+        "4224846591991fb3",
+        "04bd85f667b53212",
+        "0c344add04384fed",
+        "de0c91bfe9de4e82",
+        "dd4c922cb2263b49",
+        "1aa11df897d55196",
+        "ec9bd001252fa318"
       ]
     }
   ],
   "articles": [
-    {
-      "id": "8b429a20a152183d",
-      "title": "Tech Stock Sell-Off: Down 23%, Is Meta a Buy Now? - AOL.ca",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GR3hCLUsyb3FsQndfVzdZWktVQmV0VFNuWXlKaEhPQzJIUGY0UXd6TlRJQU9sNFlTWmRVTXR4by12ZEZ4cVY3TXZIeHVlQ2d6bUdpMzRWUVYzN1pNZjlWNktfR3JwQU1vUGZYVjBkOF94S0s3bVE?oc=5",
-      "published": "Fri, 27 Nov 2026 16:43:01 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "a7f0707d07b17f6e",
-      "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd2lNOW4zZmphMC1XY0dRVjk2RjREbVhxRlBkWGoyYndMQkprekhOSERmRmgzeW1GdWVrY0xyVVlJZnk4bWY5X25jRk4wMl9qOW01OFlLRUF0SXE3RkJnNGt3SUROcjYwY2d2al9FWkE2aW1vekhISjF4MkFwWDRpT3h4SUZqRnJJdzYxck44TkQ3V0NQUFBOZWtyWlV3NU5MX04tUzM1RW9xRHFfNFNPNk80dmw0aW9sSFBGbzY2NmdhR3VVR1F5SlFYN0FlT1JYZnBBYTBsbzZ6bDQxRVN4dVB0X2M2Vkh0a3lfUFI2VER4QTdkSGtEMUdSZEk1WTVu?oc=5",
-      "published": "Sat, 28 Nov 2026 01:19:29 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "a1d3fd4f7100a9ab",
-      "title": "Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTczemZXcDNhTWVsdy0wbi1BRklzWU80ekFDZDdsOWVySkNkTEk2T1pVVjhaU2ZUVlBlbWQ2TXJKVDZ3aXFPVnZNQUQ2ZWxRWHRNTjc0N252cFNpWE5HLUx4TC1ULUJsU3V4RlVjckFoeDVTUW1vZ1FrT0ZTZGxoUzZTeTZtMXdJWEpDZjRJVW1YZHBja0tPSV85QllNY1NPNUpCcmZIOA?oc=5",
-      "published": "Fri, 27 Nov 2026 21:41:21 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
     {
       "id": "052b63e745263a5a",
       "title": "Nasdaq marks best week in 7 months as tech stocks rebound - New York Post",
@@ -7220,7 +7301,7 @@
       "id": "a0a12fa77f1d854d",
       "title": "Dow Jones and Nasdaq Futures Extend the Rebound Ahead of the NFP Report - FXLeaders",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXBlbXgwemMzbkg0RGhlbDNyeVBnVEJ3Nk1qTlB1Z2xWaG4xMllXaEtxZmF4S0o2NmprU09rUG8tZWZpeTJIRk8wOXRqemF1Mm5fTDNCNEtkSExRa0VKcUF1eEhLd2ppZzFMZkN4czdmSDc3c2xEamRtbjNramtsSmJtSjZQdW40aElWNGVZMTlfd1RIZE1SbmJZbG9zaTJJYmxVd3NvZWpJTGpTQl81YUpxUjhhNzFjblp1TE9fOHY?oc=5",
-      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "published": "Sun, 29 Nov 2026 23:18:20 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     },
     {
@@ -7339,7 +7420,7 @@
       "id": "a3c348e659bb4738",
       "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-      "published": "Mon, 30 Nov 2026 14:13:46 GMT",
+      "published": "Mon, 30 Nov 2026 14:20:55 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
@@ -7361,6 +7442,27 @@
       "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ0lyWkhWVUpaS3d2YjJScXBfTHdFajZYcnotMjhvTTdrZW9nTmlvTTdGaWhZdnVpeTNYY2FfVXVGVl8tT0wyZHBJaXhyLUMtLVg1c1Q4aUExQUNLRGg4TFAtMVlhZUdpWHE2bXlkU3VFVGhZWm5WNFpMZS10anZLTllpYVlsMXFINjIyeE43eENtaEtuMzVBcEtkNzl1UlhLZi1KT3dQZ09KV3JfdU84dVVyZHRaTDBJR3AtZ3RoSEp0VXZ1OTJBNmZkZGd5NnNRLVJ2SjJNbUpkbVk?oc=5",
       "published": "Mon, 30 Nov 2026 16:48:50 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "e3f76cd75af6eda2",
+      "title": "In a Tech Sell-Off, Is This 11% Yielder the Smarter Play? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZmQtWDhROUxNNkQ1OW1FX3o3ZFB3SDF2YWdsNXZLYnhSTlZNZHowNVd3TjdGcXQwa0tVRU5hdllSUTh4elpoS2hFWmtIVFNNUERNU210TV9nM2xTMVpXVUNXT25TVGVveGxtZWVyQTFWSGc4RU1sY3V6aklzSC1hbnBEamhRLWlFNW5BZFcxTzFfQk5yalZGN3phRVVWdGsycklEbzNmdDY4d0NpOHdnYlRSMTJJSE5tZ2tNS1kyUkVmR3BRdlZvOWVVcmVLWnpsQ0tMeVROcw?oc=5",
+      "published": "Mon, 30 Nov 2026 17:56:03 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "e3e46e03794f6cbf",
+      "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+      "published": "Mon, 30 Nov 2026 15:17:50 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "6dfefc44d6143f85",
+      "title": "3 Numbers That Show Nvidia Stock Is Cheaper Than You Think - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDA0aURTZXJaTVkxYnZfb2pKUDZfbDkxem14T2Y4V21TZjBZSUVVaGx3aDJ6amJtOHktQ3NsQ2RObkE1S1VrZkpvb2pvVmJKV1VsNDFhODNIVnBhTmxrUmoyY1ZVQnAxMVF5SVBSNjBSLTNKaG9NYV9YSUFiajc5UFAySW1LWGZmbDNNMFRlck1Sd0JScnNEa283U0E5a2RzUTJ1VERoNmJRY3BhMTI4cGZHZjdPT3dCd0VZUGhYNWhxTWdtWFJLRi1YREVjUzQyc1JBaUQ0NS14UGNR?oc=5",
+      "published": "Mon, 30 Nov 2026 16:22:10 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -9069,22 +9171,62 @@
       "time": "2026-11-30T19:45:00+00:00",
       "close": 658.67,
       "volume": 288085
+    },
+    {
+      "time": "2026-11-30T19:50:00+00:00",
+      "close": 659.13,
+      "volume": 232120
+    },
+    {
+      "time": "2026-11-30T19:55:00+00:00",
+      "close": 658.7,
+      "volume": 298111
+    },
+    {
+      "time": "2026-11-30T20:00:00+00:00",
+      "close": 659.0691,
+      "volume": 160705
+    },
+    {
+      "time": "2026-11-30T20:05:00+00:00",
+      "close": 657.995,
+      "volume": 375408
+    },
+    {
+      "time": "2026-11-30T20:10:00+00:00",
+      "close": 658.28,
+      "volume": 243735
+    },
+    {
+      "time": "2026-11-30T20:15:00+00:00",
+      "close": 658.3621,
+      "volume": 434656
+    },
+    {
+      "time": "2026-11-30T20:20:00+00:00",
+      "close": 659.155,
+      "volume": 190766
+    },
+    {
+      "time": "2026-11-30T20:25:00+00:00",
+      "close": 658.45,
+      "volume": 316838
     }
   ],
   "status": {
-    "updated_utc": "2026-11-30T19:52:08.086320+00:00",
+    "updated_utc": "2026-11-30T20:33:59.353978+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-11-30T19:45:00+00:00",
-    "last_price_usd": 658.67
+    "last_candle_utc": "2026-11-30T20:25:00+00:00",
+    "last_price_usd": 658.45
   },
   "metrics": {
-    "evaluated_directional": 35,
-    "direction_accuracy": 0.457,
+    "evaluated_directional": 36,
+    "direction_accuracy": 0.444,
     "note": "Exploratory, overlapping forecasts; NOT a valid independent out-of-sample backtest."
   }
 }
