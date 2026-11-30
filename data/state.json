@@ -5750,20 +5750,6 @@
   ],
   "articles": [
     {
-      "id": "c70ee934776b9464",
-      "title": "Schroders Warns: Even If the Fed Pivots to Easing, a US Stock Rebound Won't Last - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TTWJXMkxiSUp0MjU0X0tMZV85a21lUmdjSExnM0RBcndFR1dsTDVxRmNGV0xZMDdLWDN3Ym1CaWtDMElESkpRQlJKRTFDamQxZWptemZRNTlQWEtJNGdXNkdjRmw4Qjk4Tl83RnBVRWtTOHE5LUE?oc=5",
-      "published": "Thu, 26 Nov 2026 13:05:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "49d5b66ca3aea64e",
-      "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkJ3aDZ6WTFiU3BtZmN5ODNWYU02WE9TU0VNT2NJNnM0WmJIemZkaEE0RkFMQV83TnhMalJaeHYydHJvT0tzOHo0d1B3VXhQckdFaEtHellRTV9qX2FzcVpwRmc5R25vYmloaHAxX193RFRvM1U0Z2lqbjRIX3FCbkpEZw?oc=5",
-      "published": "Fri, 27 Nov 2026 15:40:43 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "39d7d1d559edee7e",
       "title": "I Am Buying TQQQ, But QLD May Be The Better Choice For This Odd Correction (NYSEARCA:QLD) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzRVbm41OW1wZ0pGeWl1YUxXMDZ0dEhtREczSkZKdWJJREw4VWU3N3RTYjZ4VFVURHZnaVJxU0NNT3pNc0tOTW5qN05iQ2lsUjRySWNXR1lJLXo5VXZ3ZjdQQi1vWndRcDBFYVRZUHJpVmlScDI2cWt5cXVrNlhxeld3THpQcTlqMU9mM3BXLWdTNEx5VjZuemhzcEJ4NWZUNF9Ub2hEa2JMM3BfY25hQjRVT2FVYllzX1hhMm9RcHFOUkZORGlDRFBhaXRtTmpHMnlYdzgzNUVuTVk3ZE5qLTRFOUxYRmlFRktKVw?oc=5",
@@ -6798,6 +6784,20 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTFXeThudFFlY3dnM3pjcHV6SmstRVZYM3VTRXJxeG1VLWZGZWJOalpPN1RPYnliWE5iSDRwaTBsRmJPQVdYa25sS3ptMXA4cEV3QWt6NU9WVF91YlRKNWVfekRSM29iWlQ1a1N6cFN2LTZZdFVCX05qdE5PTGh6Zy02eVJvOVkyLWh4N244REVqZkpES0t0R2Nwa1VRbVJRbFo2MA?oc=5",
       "published": "Mon, 30 Nov 2026 06:51:44 GMT",
       "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "fb53eae6ec012b3c",
+      "title": "Will The Nasdaq Jump Before Dec 31? - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMU1KbHE4MU56UUlpb2IxRUpzcGVveEU3bWNVNnZEdUNLY0Y0LWNsUXZPQjZVVkFZNEZyWUZDR21GLXlvbmstR0RSZVRZUkdXNW05Tm1fWFRWWFRpRVUyN0JPa3FzMkVjZlN0UE9VaFVlX1N3d1dpYkVzZFZCcVljOEFEcTNBalIyMXVzSEw5MEp1OW9NLTlZSm9R?oc=5",
+      "published": "Mon, 30 Nov 2026 05:57:32 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "5ea9180d2eb6c5e9",
+      "title": "Dow Jones and Nasdaq Futures Extend the Rebound Ahead of November NFP Report - FXLeaders",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVS1IVzktV0NEVTZpOGg4QjhGWFdveHV5WEF0QUFsLWM5Xy0tM0dpVkJZUEpiRC1QRHNWdDNqVkpQSjBoeTRLdU4xeDZIQnVUSEdNb2Z2QjlTcDc3QnJIRWdZN3lRSENWNXNzTVNGRE1LOEx4VU9jLVdmSm12cTUwUV8zbTIwYVNhSEIxRE5nQVVTWTBKdC05X09tVVJKSVVqVDR3R01uMFJzbTg4R0pXcHYxeVBTODA4djZR?oc=5",
+      "published": "Mon, 30 Nov 2026 03:23:33 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -8578,7 +8578,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-11-30T08:42:02.065528+00:00",
+    "updated_utc": "2026-11-30T09:58:32.484454+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
