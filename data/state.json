@@ -6464,20 +6464,6 @@
   ],
   "articles": [
     {
-      "id": "312f6be84e26af5b",
-      "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
-      "published": "Sat, 28 Nov 2026 18:41:51 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "112b82c2638e6d0d",
-      "title": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0tIZzR5cGtjRG41aWhSNlhDckp0MUhwM2JJd3J5dFBSRW9NR1hRcTlVbXJjaWF0Rnd1UjVhczdRd0ttSllKTXJKX1FyOGRnek1rSi1JRkw3Y3BRdklDV083dkJ1czVMNmZsaElBVTlJSWxQUmZ3dWhIaEoyYlJMRTRsZVNjWElyeHVWYnRrWTY2a2FfNlMxa0hvaEt6M19uNEx1ODRQWjdCU0FmYUVUVHFxWlYtbG9OZFFFTk0zeFhIb0hOaVpIM1ZEZHNYTERib2JUZFpTbw?oc=5",
-      "published": "Sat, 28 Nov 2026 19:53:11 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "70a719af26188bd9",
       "title": "VGT vs. QQQ: Which Tech ETF Is the Better Buy for 2027? - AOL.com",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45cUVFcXZPNklQSEpCTE92UGUyaFN2TWxaNmdZUjcxWlgwVHhzbFF5eEt5c0ItV2NETklUZHVMODJsVjdMZlBzZ0tWTU03N0s2b3NBZDR3T1hiSWxaZ1lNZ2loczR5eW95YzlscVg4VEU?oc=5",
@@ -7510,7 +7496,21 @@
       "id": "818d14721fee4a71",
       "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-      "published": "Mon, 30 Nov 2026 18:54:24 GMT",
+      "published": "Mon, 30 Nov 2026 14:13:01 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "49ab78c1f638cb4b",
+      "title": "SITCo Tech Leadership Tape \u2014 Indicator by SITCo_ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qa0dXNmVGN0lUbHBBV1NhQmRrVGk2OWU5Rloza09HbzlGWDJPMXpBcGFmdlBIZnp0c2JaemFVY29kVTlqbW9mRld6bjRFc2h0SHY4VTNrMHE0aHBQVTdCNy1jVlZrb3dDWGFJdDFEYW5uOTAyWVREOVFFNA?oc=5",
+      "published": "Mon, 30 Nov 2026 14:08:01 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "0078851e47f31538",
+      "title": "Wall Street's Three Major Indexes Close Higher; Google Class A Surges Over 7% in a Single Day, Anthropic Jumps Nearly 16% to Reclaim IPO Price - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZG9hTmdJQ1VacUZtY0VmbXBqVC1UbXMwRC12amhOQ2JYXy1YcEVHMkJXWk1LT0I0ZFJtSTFkOWZHdEU5cFpNVW5YQU9HSzk4V0hOS1FxQlpzdkZIOW9mcVUwRWlvcUhKd2w0MnpJTUdmcFUwTXc?oc=5",
+      "published": "Tue, 01 Dec 2026 00:55:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -9297,7 +9297,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-01T06:57:11.854085+00:00",
+    "updated_utc": "2026-12-01T09:29:48.312193+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
