@@ -1,14 +1,14 @@
 {
   "status": "forward_observations_only",
-  "eligible_forecasts": 58,
+  "eligible_forecasts": 59,
   "excluded": {
     "legacy_not_forward_verified": 7,
     "unresolved": 1
   },
-  "directional_predictions": 37,
-  "directional_accuracy": 0.4595,
-  "always_up_accuracy_same_subset": 0.4865,
-  "brier_score": 0.2683,
-  "coverage": 0.6379,
+  "directional_predictions": 38,
+  "directional_accuracy": 0.4474,
+  "always_up_accuracy_same_subset": 0.4737,
+  "brier_score": 0.2691,
+  "coverage": 0.6441,
   "warning": "Overlapping horizons are correlated. This is descriptive paper research, not an independent backtest or evidence of trading profitability."
 }

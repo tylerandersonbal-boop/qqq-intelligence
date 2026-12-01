@@ -6568,7 +6568,7 @@
       "origin_utc": "2026-12-01T17:30:00+00:00",
       "recorded_utc": "2026-12-01T17:39:58.359511+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 667.6901245117188,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.5588,
@@ -6597,8 +6597,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": -0.000524,
+        "direction_correct": false,
+        "evaluated_utc": "2026-12-01T19:31:55.551979+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict UP?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": 0.000645,
+            "momentum_60m": -0.001138,
+            "volatility": 0.001109,
+            "volume_ratio": 0.046
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": -0.000524
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": false
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "0a832b6bf6fdd3aa",
         "6c2f3a06f6226377",
@@ -6615,80 +6661,66 @@
         "28ab1289ee1538e6",
         "9142fbd3b0a7f733",
         "4c08722a6732987c"
+      ],
+      "entry_bar_utc": "2026-12-01T17:40:00+00:00",
+      "target_utc": "2026-12-01T17:55:00+00:00"
+    },
+    {
+      "id": "2026-12-01T19:25:00+00:00-h3",
+      "origin_utc": "2026-12-01T19:25:00+00:00",
+      "recorded_utc": "2026-12-01T19:31:55.551979+00:00",
+      "horizon_candles": 3,
+      "entry_price": null,
+      "scoring_version": "forward_v2",
+      "prediction": {
+        "up_probability_raw_shrunk": 0.5882,
+        "expected_return": 0.000174,
+        "matches": 30,
+        "direction": "UP",
+        "features": {
+          "momentum_15m": 0.000688,
+          "momentum_60m": 0.002292,
+          "volatility": 0.000705,
+          "volume_ratio": 0.105
+        }
+      },
+      "strategy_context": {
+        "status": "observed_not_predictive",
+        "rsi_14_close": 64.86,
+        "sma_10_close": 668.6822,
+        "sma_20_close": 668.1418,
+        "short_sma_above_long": true,
+        "support_20_prior_closes": 667.34,
+        "resistance_20_prior_closes": 669.54,
+        "close_breakout_above_prior_resistance": false,
+        "close_breakdown_below_prior_support": false,
+        "relative_volume_20": 0.095,
+        "vwap": null,
+        "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
+        "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
+      },
+      "outcome": null,
+      "why": [],
+      "news_snapshot_ids": [
+        "a9ae05110cbc38a3",
+        "28ab1289ee1538e6",
+        "9142fbd3b0a7f733",
+        "4c08722a6732987c",
+        "637d57acc8ac4e5b",
+        "3feb4963e35fe600",
+        "ad482dc878489128",
+        "75393aa658f32447",
+        "15d7c1c918df9d72",
+        "6765517addd903ec",
+        "ec9bd001252fa318",
+        "c606bdc191bd4da7",
+        "2be407280e60d550",
+        "c8c2b5220ef552d9",
+        "b7c29f233c69dff7"
       ]
     }
   ],
   "articles": [
-    {
-      "id": "1ac6741e216d4335",
-      "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
-      "published": "Fri, 27 Nov 2026 21:01:23 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "942229e86340db68",
-      "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
-      "published": "Tue, 01 Dec 2026 04:04:39 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "9ab8ccb44b195a93",
-      "title": "Anthropic Set to Join Nasdaq-100 on December 21, Adding a Small QQQ Position - PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2FxTXdQUTFIbm42R2htbDk1RWo0cm5JY3l0QXprMmdjUjUyTjlrNy1Mc0NyN1RDb1lvWEl3dXhLWmduVFE5ektKelFIVWZ2STdhcnRCT2x0V2VfeV9ZT2Q5U2dSYUMzRUZwUW5QX3psX1YxS3hkM2ZYcmpLTTI3M3hpS2pUU2hwdXg2YWlpdkFRLXllb1BZZlhMcWpOOFVxbF9CQg?oc=5",
-      "published": "Sat, 28 Nov 2026 19:02:32 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "6db80a16ea1df8ba",
-      "title": "QQQ News | INVESCO QQQ TRUST SERIES 1 (NASDAQ:QQQ) - ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpcWRtX2RjS2I5MFhUNnd4UnVWRUdZazI4WHJBNFdwc25Rek9uZkptd0hXcUxFWnE4S3hYYUxQQ1lidkptVTFJeVVRdXQ4TGt6MkJrS2tMb0NzQQ?oc=5",
-      "published": "Sat, 28 Nov 2026 01:00:29 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "3cc588e024947c83",
-      "title": "3 Best Tech Stocks To Buy Now For 2027 - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwMEtwekVqWVVfOHA5UHl6bU9Vb2k0eEIxTGdyNmJ5d1FrM3lubzRpS1drX3pZV1pSU2JrNU8zVDhQdXRwWklIWHpoMlFiQUxxa21sVEQyM2hudFN3OXA5dEdsRmt4ZTE1VDUzSVN1dzd2SXFLLTJIb3ktNGs?oc=5",
-      "published": "Sat, 28 Nov 2026 20:42:00 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "e39249f2cfb6a098",
-      "title": "Volatile stock market confronts jobs data, rate view as next tests - KELO-AM",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlE3QzFmQ1NiNm1JMldTdzEyTzItalR1VHdMdkQ4dE9uSzhwTWt4bk5HaThMbTZzOS1GWXJZbTlqMERkaVR5d0JocGw0UXBqa01LT2VXTEFrRGdJcWFTQkpKckRxak5UT00xazBOSXd6TENiZmJGN2I2X085TEliM1FCTVFzRkdOTUNXaGF5a3NleUQtci15VQ?oc=5",
-      "published": "Fri, 27 Nov 2026 15:57:40 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "cdc7535416f502f8",
-      "title": "QQQ\u2019s Ten Major Drawdowns Show How Technology Narratives Break - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VdlJCc1dzb0piNnNBTkRGdGs2cGZYZWFkUl9XelBpNjl1eW9nQzZzVEd3VUcyang1ZUhsb1dPRWJIZGdXSldnZTQzVGc1RmR6T2duTGVjMlU?oc=5",
-      "published": "Sat, 28 Nov 2026 00:37:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "7be913b6f16d3a73",
-      "title": "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHNhNFA2SWRETlowRzBoYk0yMGNOZ3dQMlBnQ2RpdndIalFaUXJnUDl6NVhvR3ZYMGFBN3ltT1hDV1hRRXc5SExCbVlCSTVlTE9VcS01ZlJvaHJ4c2VfMkMzaGNpMTNKX1V4c1FJRkxZMzQyaGJoWHFXWDlpcXgyLWFRbm1TRDQwa0NfQUZQdjRSTmdPaXY5UHgwSzZwdTAxMzZFNEFSblRfNlJDeHpxdGdhdEtPR00tVlFzSEk3NlA3bk1Xc0hYOUVjYzY?oc=5",
-      "published": "Sun, 29 Nov 2026 14:08:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "968a1d1c5b9f35ae",
-      "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy? - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
-      "published": "Sat, 28 Nov 2026 16:31:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "edcf8cf8285320fd",
-      "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
-      "published": "Sun, 29 Nov 2026 14:00:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
     {
       "id": "eb6d21f6a2c6d415",
       "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
@@ -7667,6 +7699,76 @@
       "title": "Tech Selloff Pushes Investors Into Buffer ETFs as Nasdaq Slides 13% - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZmthT2JrZVp1MDNTdmRkNU13TUM3cjJCMWN5ZnNHdVdITEhuWXdNbjJTN0YzZkZfUV9aNVJwUjY3Vzd4M1pwdzZTTzBQaE1xNXE1VXF2Sl9UMlpfSkNNaXluS2U1b1IxZHpkSTFiSGxDOU5jdHc?oc=5",
       "published": "Tue, 01 Dec 2026 16:05:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "a9ae05110cbc38a3",
+      "title": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWFvZGlCaUZidjVEczVkMk90VEZ2Ui00cmdNQzRsU1BjeUdIc3k3LWY1R1M2NmVMMHJIMkxzTjFnWi1QTl9iR1VjRkp2bXphYjRfaER0V1BNOWNzdXJJMk9wTklHTDJXVnc3UnFMQWZBSzNDSGtveS13QmRCbVl1VkloVnNxai1QeVNEN3RPTzRFbXRS?oc=5",
+      "published": "Tue, 01 Dec 2026 17:15:16 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "637d57acc8ac4e5b",
+      "title": "The Stock Market Sounds an Alarm as Investors Get More Bad News About President Trump's Economy - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYWhsU0FILXNzNXg0RVRqTmhzOG9LZlgzc1lKczhFVEs3SVoxM1ljcEtTeWgtSENma0d6bUdOaTRQc25JVFROVjF4YTVIQVloWHRZYTdMTmZkd211azVXbHl5TGlvZXh3VmhqUHo1UTVSaGNBQmtYTkZCQXBLWnlCVlVfb1JGdkM5VW5raWxnSVZ5OFh0WGhuYl95dUhrVVBPWTgzUGRlWXVLdW1rNGxHSTh2eGFWcTJtM2xrZ3k5M1hXU3RZWDdUVkVxVEFtS1F1U29vZ0tuWjVaeVZYUEJfREc2eFg5eHJDRFQ0YmllNTdWZmxwNnk1M0luVDJBcjBDaWw0WWxmNUxnbWs?oc=5",
+      "published": "Tue, 01 Dec 2026 10:08:22 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "3feb4963e35fe600",
+      "title": "Nasdaq 100 futures rise 200 points: 5 things to know before Wall Street opens - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYlpjQmtQcHAtbWF2ZFFyLWk0Mm84VGJENnJNNTVKXzJhVG5GeWpnbWhZNVdCZnh1X1o2d2p2b3FuNk4wdjFIZDJJSDlrRTM0UF9GU296b2g3cC10aVFFUjBublNRYjQ2QzZGdjg3MUlCYUtkR1dHeHV2UUpIS3lienN5NjFIVjB0blEtV3NacE5SS2FhMkZqdDQ0bHoxZVo2S3IxUkhvYlhkMlNUV0ZPeVgzbmdEZ01FYU9NR0k0MjlUa01qMWprVVN1aFNwZw?oc=5",
+      "published": "Tue, 01 Dec 2026 11:06:58 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "6765517addd903ec",
+      "title": "Why SLM Corporation (NASDAQ:SLM) Fell on the Nasdaq Composite Without Company News - kalkine.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2hmOTdvWnI1MTR2ZkZiWkZ1eTdNdUJHTV9SeGMzTXo5YVJ6WUFEdkxUT2kzWVVxeE9DOUltR2J4bnNNZW44S2J2X095SXFxN2pNNjYzODdDSVAzR2I0RzdQMnV4WGx3UldhUWFqaThUSlRaM09IRmxPTDlWZ1N0eURlZl9STWxKUzI3OGh3djhVUzVNYzVIazR2elE0MHlZYVotYU00ZDNxYVhKNHhLUllrSmU?oc=5",
+      "published": "Tue, 01 Dec 2026 11:40:00 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "2be407280e60d550",
+      "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGtEa0NHYmtFc2FFTndpVGpVeDRNY0hxYmRWQTNjellIRmdBcWpkT0xHaXpCOVhNOTBOLW5VU2lYS1BBSlhsZGVQZlBZaS1SNFVSUlp2bUt3RmdkVTF1a0oyc0I4VE5OSmliVlpteDJMTVJIc3hSNGE2M2ctcERyanFVaWdqV2xNR0dqYjVnY0R0cVR5QjNiaUxqaw?oc=5",
+      "published": "Tue, 01 Dec 2026 18:47:02 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "c8c2b5220ef552d9",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamgzbDhIdUowVmZaNjJ0RnhvNl9hOHNwcENwMGxvd0liNnc1cFotRG1UZmFfS0lfUWRUaDhSd2MtbnIxZDZFdzBkTE5aMHBmdXY0R19ONVJ4NmJzWi15c2tyZl94Ulp4UEh3WVI1b3hiRUJncXJaMktBYjNFTkdyVTgtMEhCQXdHRTVlTW50dWVvS0JjbG5GYkg0eC1rYkdRWS1TRGJ0a29tZlFCQnVqMVhVaVNUYnVIbUp3QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 17:45:01 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "b7c29f233c69dff7",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSm00U1JqYkRIMXlIMkx6YmNhWlBBb0FFd1lkQ05qTVRQSGU3c2pSQmloNVFIMjhlbmVWS245M0ZxVlRJb0xqRE9KY1VSdG5kWmxqOXhfUWd1dFoyTTdHdVJJZ09XaDBFYzRmZzhtXy1yYjZ6SE4weFJ1WkgzUmZBZG02ZFg2WnY1TU5vajZabGwyVTRUUEEyY2ZrMUdNdGpubm5qVEZjVlhiVHVvTHdSazAxNjc0UXpGbzNTaWl1aUNrWGpzVk5HZEVhYnpNdkEtZm5QWjJIVG5lSDRITjBVVU80ektwMWlXbUpvSldHcmNyb0U?oc=5",
+      "published": "Tue, 01 Dec 2026 18:28:08 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "b71b4edfdf43456a",
+      "title": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends. - Eastern Progress",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWEV1U0pKTHpaNHdkOGRacUZfSTVtWWJweFpaUko2dER0ZWpoQXFFQTUzZkFfdFB6Y054TTU1MHI2NU1EUDNkYVhjdldJaGU0SGZEcVV0QnRsSjFrSjFqbjA1S3RrTkRvRGhHVnpxdGNLdGFQaXlaUkxtQl9VTUVuUGgwMzh0ZlgtZm9UQVRZUXVWUXJnOWpGbTVhdW1LeDhfN3ZmRDVWYlJmcHJTclBSWk1ZaG8zTWM3cFdocDU2Z0h1b3ZSR25lRlFpaG9JYzZrNTdOVHRZUGlydk9HWTBGanJwcjVDZw?oc=5",
+      "published": "Tue, 01 Dec 2026 10:35:02 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "e154e9ae84813ef9",
+      "title": "Anthropic gains as JP Morgan sees possible Nasdaq 100 inclusion - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTl2eU9CU3BZeWE2c1ZpSDRiOFZ5bFBsaVRrMzZXUEhkQUpJVkFkSFgzZnpuendvVDlMZS1MS0xlYVM2Z0FIQmctbzA4NGJDVk1BWVdLQ1l4aDhscDRoMkFpMkdWVll5VTVJNjdPY3FQeHZlN2N2a3l0ekY5NWZXazdqQkpwakRLeUMyb3BYTFB0cFc5RGpCY0tJTWFNNmlRdDJr?oc=5",
+      "published": "Tue, 01 Dec 2026 17:45:15 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "48977ea1dd2b939a",
+      "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02aDBpUWN4ZVp0ajliNXhvdWpuVWc1Z1B4eEVyUUFmN2RoazgzbUlUaU9kR1JTU2Q0bVR6ck45M2szN28wUWVmcmRoZlRnQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 22:28:46 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -9240,22 +9342,137 @@
       "time": "2026-12-01T17:30:00+00:00",
       "close": 666.8,
       "volume": 397692
+    },
+    {
+      "time": "2026-12-01T17:35:00+00:00",
+      "close": 667.33,
+      "volume": 573006
+    },
+    {
+      "time": "2026-12-01T17:40:00+00:00",
+      "close": 667.6901,
+      "volume": 422101
+    },
+    {
+      "time": "2026-12-01T17:45:00+00:00",
+      "close": 667.8228,
+      "volume": 313888
+    },
+    {
+      "time": "2026-12-01T17:50:00+00:00",
+      "close": 668.21,
+      "volume": 386579
+    },
+    {
+      "time": "2026-12-01T17:55:00+00:00",
+      "close": 667.34,
+      "volume": 26333506
+    },
+    {
+      "time": "2026-12-01T18:00:00+00:00",
+      "close": 667.425,
+      "volume": 441555
+    },
+    {
+      "time": "2026-12-01T18:05:00+00:00",
+      "close": 667.66,
+      "volume": 185876
+    },
+    {
+      "time": "2026-12-01T18:10:00+00:00",
+      "close": 667.71,
+      "volume": 353692
+    },
+    {
+      "time": "2026-12-01T18:15:00+00:00",
+      "close": 667.71,
+      "volume": 455711
+    },
+    {
+      "time": "2026-12-01T18:20:00+00:00",
+      "close": 667.47,
+      "volume": 402318
+    },
+    {
+      "time": "2026-12-01T18:25:00+00:00",
+      "close": 667.55,
+      "volume": 169844
+    },
+    {
+      "time": "2026-12-01T18:30:00+00:00",
+      "close": 667.47,
+      "volume": 298947
+    },
+    {
+      "time": "2026-12-01T18:35:00+00:00",
+      "close": 667.47,
+      "volume": 497753
+    },
+    {
+      "time": "2026-12-01T18:40:00+00:00",
+      "close": 667.8014,
+      "volume": 354247
+    },
+    {
+      "time": "2026-12-01T18:45:00+00:00",
+      "close": 668.3801,
+      "volume": 242167
+    },
+    {
+      "time": "2026-12-01T18:50:00+00:00",
+      "close": 668.32,
+      "volume": 30399351
+    },
+    {
+      "time": "2026-12-01T18:55:00+00:00",
+      "close": 668.03,
+      "volume": 530495
+    },
+    {
+      "time": "2026-12-01T19:00:00+00:00",
+      "close": 669.1099,
+      "volume": 529489
+    },
+    {
+      "time": "2026-12-01T19:05:00+00:00",
+      "close": 668.66,
+      "volume": 302920
+    },
+    {
+      "time": "2026-12-01T19:10:00+00:00",
+      "close": 668.62,
+      "volume": 394327
+    },
+    {
+      "time": "2026-12-01T19:15:00+00:00",
+      "close": 669.54,
+      "volume": 226516
+    },
+    {
+      "time": "2026-12-01T19:20:00+00:00",
+      "close": 669.28,
+      "volume": 253849
+    },
+    {
+      "time": "2026-12-01T19:25:00+00:00",
+      "close": 669.0802,
+      "volume": 300004
     }
   ],
   "status": {
-    "updated_utc": "2026-12-01T17:39:58.359511+00:00",
+    "updated_utc": "2026-12-01T19:31:55.551979+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-12-01T17:30:00+00:00",
-    "last_price_usd": 666.8
+    "last_candle_utc": "2026-12-01T19:25:00+00:00",
+    "last_price_usd": 669.0802
   },
   "metrics": {
-    "evaluated_directional": 37,
-    "direction_accuracy": 0.459,
+    "evaluated_directional": 38,
+    "direction_accuracy": 0.447,
     "note": "Exploratory, overlapping forecasts; NOT a valid independent out-of-sample backtest."
   }
 }
