@@ -6874,7 +6874,7 @@
       "origin_utc": "2026-12-02T16:40:00+00:00",
       "recorded_utc": "2026-12-02T16:49:58.795389+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 666.3900146484375,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.4118,
@@ -6903,8 +6903,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": -0.000255,
+        "direction_correct": true,
+        "evaluated_utc": "2026-12-02T18:41:46.742266+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict DOWN?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": 0.000993,
+            "momentum_60m": 0.002728,
+            "volatility": 0.001303,
+            "volume_ratio": 1.317
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": -0.000255
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": true
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "046cd8878b746c7e",
         "e93db504582fa28a",
@@ -6921,24 +6967,66 @@
         "9b7eb8a482b399e8",
         "d035adba0f5f483f",
         "443d69a42f2fb8ba"
+      ],
+      "entry_bar_utc": "2026-12-02T16:50:00+00:00",
+      "target_utc": "2026-12-02T17:05:00+00:00"
+    },
+    {
+      "id": "2026-12-02T18:35:00+00:00-h3",
+      "origin_utc": "2026-12-02T18:35:00+00:00",
+      "recorded_utc": "2026-12-02T18:41:46.742266+00:00",
+      "horizon_candles": 3,
+      "entry_price": null,
+      "scoring_version": "forward_v2",
+      "prediction": {
+        "up_probability_raw_shrunk": 0.6471,
+        "expected_return": 0.000823,
+        "matches": 30,
+        "direction": "UP",
+        "features": {
+          "momentum_15m": -0.001317,
+          "momentum_60m": -0.001676,
+          "volatility": 0.000624,
+          "volume_ratio": 0.493
+        }
+      },
+      "strategy_context": {
+        "status": "observed_not_predictive",
+        "rsi_14_close": 51.26,
+        "sma_10_close": 668.1049,
+        "sma_20_close": 667.5691,
+        "short_sma_above_long": true,
+        "support_20_prior_closes": 665.44,
+        "resistance_20_prior_closes": 668.7899,
+        "close_breakout_above_prior_resistance": false,
+        "close_breakdown_below_prior_support": false,
+        "relative_volume_20": 0.052,
+        "vwap": null,
+        "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
+        "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
+      },
+      "outcome": null,
+      "why": [],
+      "news_snapshot_ids": [
+        "d41781e5e842af14",
+        "046cd8878b746c7e",
+        "b3652671f49913b0",
+        "e93db504582fa28a",
+        "6c2f3a06f6226377",
+        "38a4f94b77ead579",
+        "114dcd6a778aa2f0",
+        "5b786cc724404ed8",
+        "3f016666c2f7d3fa",
+        "f53293b8b031b887",
+        "f4ac0f5a08a61b51",
+        "130517773eeb3c73",
+        "9b7eb8a482b399e8",
+        "d035adba0f5f483f",
+        "443d69a42f2fb8ba"
       ]
     }
   ],
   "articles": [
-    {
-      "id": "bf6e8a568999f450",
-      "title": "CoreWeave and Nebius Face Potential Nasdaq 100 Removal - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2SW9TeE9nVFhLUGFQUlhGVnRuM0x4UnNXMlM0UHZlZy12dTQ4UjV2SEVMZ2x3MC03bFczODJVbTJPdXBMeFhET1QxZDRZWmpaenFObUlXSXlyU190WUNXVGZjMjFIQ01OY052NkdrSnV2UWs3bTIzbkJR?oc=5",
-      "published": "Sun, 29 Nov 2026 19:12:09 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "66d29a319044ca50",
-      "title": "Amazon Stock (AMZN) Rises 4.0% as Tech Stocks Rebound (Nov 27) - Gotrade",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjVPZFRFYjBvSjFwcDhRRFFaa2s1bUFkYzNiWmQxSDl5NHk1cDBzVXBjNnMyN2twaFZmQjV2YVFjNGJxZG1rSENWMDdqRS0zWWR1eEVRNWVHTFNvZ0p6Z1k1Y1loVndqNHg3VGNqUFcxdnRRUjVFeDhiSUg5NTZVMA?oc=5",
-      "published": "Mon, 30 Nov 2026 04:30:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
     {
       "id": "159630552d9277d2",
       "title": "Word on Wall Street: Stock Market Corrections Are A Normal Occurrence In A Bull Market | Wyncote Wealth Management Group - MoreThanTheCurve",
@@ -7974,6 +8062,20 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEZxaWFBbEo3YkdybDJONi1SbnM3M1J4SFktOVhRNFoxcjE4djk0V0szTUlPSjF6X29jZUlhb1FTN2JuNUM4Ynd1d1VBZm11R3FvU3h4MmduTjhMMGJReENRY0c1M2FETFQtU25YWkpObGRueVk0NEtVT0ppS2l4bg?oc=5",
       "published": "Wed, 02 Dec 2026 12:34:28 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "d41781e5e842af14",
+      "title": "Nasdaq 100 outlook: QQQ and TQQQ inflows jump as BlackRock turns bullish - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmRvM2NUMldaT0tsUTE0bG1hZ19YZHhJMXlWR2s1NU1wUEN5amJxcFJURHk0cTNlWmhmTzRPbmxvUUFhZkhmWllxNVZiem1JYVV3UUd6VTdvQWpzUDJWT0pINlI5S0YxME44cDlTand0ZkhXamV3V1otSXRyUnppMjdaT0JBUlU3MmhuOEpNdTdTXzI1Q2ZxRlhEcEMxMDhBNzUyQXkzaHV4blc1YTFvV1Z4NE1CYllWOGRpdjJQalhSWDRjQkVZ?oc=5",
+      "published": "Wed, 02 Dec 2026 13:13:00 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "6e87e4ca2b4ded73",
+      "title": "Nasdaq falls 4.5% as AI worries weigh on tech stocks - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm1wTzYtamM1X2t2MWhoaTdVbWJfNTJ2RmdkM0gwZDF1ckpGMXZjamFiSjRPVHF2RmFJTmxaU09BT01LRDNNZUZnekRIeGpqYllRalhCYXZUcjI5MGtkbjJIWHJEQVNBVjl1Z0VJYVJfOVAwYV9TUEZqeEhYS0ZxTzVtZjdGbWxwQ25wNzRYU1JnWE5yaUpTaHVFRHlzQmdHS2ZHb0F3TjkySkU?oc=5",
+      "published": "Tue, 01 Dec 2026 14:50:40 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -9496,22 +9598,137 @@
       "time": "2026-12-02T16:40:00+00:00",
       "close": 665.4,
       "volume": 16091320
+    },
+    {
+      "time": "2026-12-02T16:45:00+00:00",
+      "close": 666.2,
+      "volume": 249550
+    },
+    {
+      "time": "2026-12-02T16:50:00+00:00",
+      "close": 666.39,
+      "volume": 183535
+    },
+    {
+      "time": "2026-12-02T16:55:00+00:00",
+      "close": 665.95,
+      "volume": 33324857
+    },
+    {
+      "time": "2026-12-02T17:00:00+00:00",
+      "close": 665.44,
+      "volume": 230514
+    },
+    {
+      "time": "2026-12-02T17:05:00+00:00",
+      "close": 666.22,
+      "volume": 249553
+    },
+    {
+      "time": "2026-12-02T17:10:00+00:00",
+      "close": 665.78,
+      "volume": 18144132
+    },
+    {
+      "time": "2026-12-02T17:15:00+00:00",
+      "close": 665.9723,
+      "volume": 552849
+    },
+    {
+      "time": "2026-12-02T17:20:00+00:00",
+      "close": 666.58,
+      "volume": 188053
+    },
+    {
+      "time": "2026-12-02T17:25:00+00:00",
+      "close": 667.15,
+      "volume": 391720
+    },
+    {
+      "time": "2026-12-02T17:30:00+00:00",
+      "close": 667.84,
+      "volume": 19384461
+    },
+    {
+      "time": "2026-12-02T17:35:00+00:00",
+      "close": 668.41,
+      "volume": 236650
+    },
+    {
+      "time": "2026-12-02T17:40:00+00:00",
+      "close": 668.73,
+      "volume": 174566
+    },
+    {
+      "time": "2026-12-02T17:45:00+00:00",
+      "close": 668.21,
+      "volume": 238791
+    },
+    {
+      "time": "2026-12-02T17:50:00+00:00",
+      "close": 668.238,
+      "volume": 170107
+    },
+    {
+      "time": "2026-12-02T17:55:00+00:00",
+      "close": 668.585,
+      "volume": 369558
+    },
+    {
+      "time": "2026-12-02T18:00:00+00:00",
+      "close": 668.37,
+      "volume": 342193
+    },
+    {
+      "time": "2026-12-02T18:05:00+00:00",
+      "close": 668.41,
+      "volume": 557631
+    },
+    {
+      "time": "2026-12-02T18:10:00+00:00",
+      "close": 667.93,
+      "volume": 188642
+    },
+    {
+      "time": "2026-12-02T18:15:00+00:00",
+      "close": 668.7899,
+      "volume": 872184
+    },
+    {
+      "time": "2026-12-02T18:20:00+00:00",
+      "close": 668.17,
+      "volume": 216721
+    },
+    {
+      "time": "2026-12-02T18:25:00+00:00",
+      "close": 667.84,
+      "volume": 1111406
+    },
+    {
+      "time": "2026-12-02T18:30:00+00:00",
+      "close": 667.4264,
+      "volume": 424235
+    },
+    {
+      "time": "2026-12-02T18:35:00+00:00",
+      "close": 667.29,
+      "volume": 201259
     }
   ],
   "status": {
-    "updated_utc": "2026-12-02T16:49:58.795389+00:00",
+    "updated_utc": "2026-12-02T18:41:46.742266+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-12-02T16:40:00+00:00",
-    "last_price_usd": 665.4
+    "last_candle_utc": "2026-12-02T18:35:00+00:00",
+    "last_price_usd": 667.29
   },
   "metrics": {
-    "evaluated_directional": 40,
-    "direction_accuracy": 0.45,
+    "evaluated_directional": 41,
+    "direction_accuracy": 0.463,
     "note": "Exploratory, overlapping forecasts; NOT a valid independent out-of-sample backtest."
   }
 }
