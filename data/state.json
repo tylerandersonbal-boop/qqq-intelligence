@@ -7894,7 +7894,7 @@
       "origin_utc": "2026-12-04T19:40:00+00:00",
       "recorded_utc": "2026-12-04T19:49:38.312772+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 656.5499877929688,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.5294,
@@ -7923,8 +7923,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": -0.002866,
+        "direction_correct": null,
+        "evaluated_utc": "2026-12-04T20:36:43.537393+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict UNCERTAIN?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": -9.1e-05,
+            "momentum_60m": 0.002069,
+            "volatility": 0.000849,
+            "volume_ratio": 0.56
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": -0.002866
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": null
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "88b13dddc2cc7d5b",
         "89f61b02eac55e67",
@@ -7941,17 +7987,66 @@
         "9c6f8cdb47a43fe7",
         "f7b179e503f32d36",
         "4a340ab62bdd6eb5"
+      ],
+      "entry_bar_utc": "2026-12-04T19:50:00+00:00",
+      "target_utc": "2026-12-04T20:05:00+00:00"
+    },
+    {
+      "id": "2026-12-04T20:30:00+00:00-h3",
+      "origin_utc": "2026-12-04T20:30:00+00:00",
+      "recorded_utc": "2026-12-04T20:36:43.537393+00:00",
+      "horizon_candles": 3,
+      "entry_price": null,
+      "scoring_version": "forward_v2",
+      "prediction": {
+        "up_probability_raw_shrunk": 0.6176,
+        "expected_return": 0.000501,
+        "matches": 30,
+        "direction": "UP",
+        "features": {
+          "momentum_15m": -0.001336,
+          "momentum_60m": -0.005279,
+          "volatility": 0.001345,
+          "volume_ratio": 1.185
+        }
+      },
+      "strategy_context": {
+        "status": "observed_not_predictive",
+        "rsi_14_close": 32.93,
+        "sma_10_close": 654.6693,
+        "sma_20_close": 655.8484,
+        "short_sma_above_long": false,
+        "support_20_prior_closes": 652.66,
+        "resistance_20_prior_closes": 658.0172,
+        "close_breakout_above_prior_resistance": false,
+        "close_breakdown_below_prior_support": false,
+        "relative_volume_20": 1.438,
+        "vwap": null,
+        "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
+        "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
+      },
+      "outcome": null,
+      "why": [],
+      "news_snapshot_ids": [
+        "88b13dddc2cc7d5b",
+        "89f61b02eac55e67",
+        "af1c9a8ee6a36ac9",
+        "94f0747f3f54c122",
+        "5362084ba5a93e51",
+        "8e962abafd7eb076",
+        "202f4ada096d0909",
+        "5a235d0f9f73a749",
+        "80dca3d579bfe0d1",
+        "089ee5db6e07acdf",
+        "5f1f72a33cf3db20",
+        "47ebd6d5a63c7ad0",
+        "9c6f8cdb47a43fe7",
+        "4a340ab62bdd6eb5",
+        "f7b179e503f32d36"
       ]
     }
   ],
   "articles": [
-    {
-      "id": "86cc2786e8ac3359",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRVo0RW9WYm12WEo5bGwteUJPOEJ2WDdNUzV0bl9fc1haRWoxSV9ONnpJSFRuM1pVVG1hYU9kYjV5aERJbWxwZGFxQTNiby15aUZtZnRWTmV4WWQwZEZUUmIzU3BSWHF3TzVocE0ybldETElaUWVwSVNTSzJfLVJwTTdhNko1dkdHek1jX21jaVg3RXNiQ3dNUHc4QXRpT203LVN5SjUyMXc4UExXSGl1VWdDdXZLT0RTN2xpZG03TDVfeDhRckU5NU85TjJSWGlfWGpZemRJTVpxZEZjTkZDRTY5eDhZQm5CM0d6TFV3dVpUajg?oc=5",
-      "published": "Tue, 01 Dec 2026 21:37:15 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
     {
       "id": "901cdb623e8dc8b8",
       "title": "Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now? - The Globe and Mail",
@@ -8866,7 +8961,7 @@
       "id": "c58f2ee0c8e2ac68",
       "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-      "published": "Fri, 04 Dec 2026 08:21:09 GMT",
+      "published": "Thu, 03 Dec 2026 22:23:21 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
@@ -8993,6 +9088,13 @@
       "title": "OpenAI Revenue Shortfall Sends Nasdaq Futures Down 2.5% as AI Trade Cracks - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NbGg4bmhYTkhOUTEtOWdSYWg4aHJjcmtINkg4OXk5aU93UWJ5YVAyN0sxT0ZXR201SzAwS2tkSVc1WENSMEZnOUt6OWl1UTA5RzIzQk1Sbk4yR2YtRW9iQjBlZDBNaUNua3NvbGY0TGtGYU1HNVE?oc=5",
       "published": "Fri, 04 Dec 2026 13:25:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "1e158a23c0f43182",
+      "title": "Microsoft Raised Its Dividend Nearly 8%. These 3 Tech Stocks Keep Paying More - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHZaV0s5QU04UUFmS09WZDZYR3ZkcVdrV1d3VVV6WmVDejM5bU9Qc0pPcW9rUmNZQ1VqcVZoNWpSSmY1dUpRNmlhNld1dW5yUjk2UXJFSHh4WTFuVnJfbllsV3FPZXd6UXVnSTN6c21hRGhHVlZJUVZOWjBOaElnV0Vxb0VnbmVITVB3NkctU3E2N2x4YlNKYXd5ZDc2TFNXUEpDWHNrOTFvb2hhZzl2cEc4NU9DR0IzZXc4?oc=5",
+      "published": "Fri, 04 Dec 2026 16:17:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -10871,18 +10973,68 @@
       "time": "2026-12-04T19:40:00+00:00",
       "close": 657.11,
       "volume": 158002
+    },
+    {
+      "time": "2026-12-04T19:45:00+00:00",
+      "close": 656.64,
+      "volume": 233297
+    },
+    {
+      "time": "2026-12-04T19:50:00+00:00",
+      "close": 656.55,
+      "volume": 347120
+    },
+    {
+      "time": "2026-12-04T19:55:00+00:00",
+      "close": 655.54,
+      "volume": 407428
+    },
+    {
+      "time": "2026-12-04T20:00:00+00:00",
+      "close": 654.28,
+      "volume": 601438
+    },
+    {
+      "time": "2026-12-04T20:05:00+00:00",
+      "close": 654.668,
+      "volume": 804103
+    },
+    {
+      "time": "2026-12-04T20:10:00+00:00",
+      "close": 654.6,
+      "volume": 371076
+    },
+    {
+      "time": "2026-12-04T20:15:00+00:00",
+      "close": 654.865,
+      "volume": 369322
+    },
+    {
+      "time": "2026-12-04T20:20:00+00:00",
+      "close": 652.66,
+      "volume": 1579423
+    },
+    {
+      "time": "2026-12-04T20:25:00+00:00",
+      "close": 652.9,
+      "volume": 1326836
+    },
+    {
+      "time": "2026-12-04T20:30:00+00:00",
+      "close": 653.99,
+      "volume": 658129
     }
   ],
   "status": {
-    "updated_utc": "2026-12-04T19:49:38.312772+00:00",
+    "updated_utc": "2026-12-04T20:36:43.537393+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-12-04T19:40:00+00:00",
-    "last_price_usd": 657.11
+    "last_candle_utc": "2026-12-04T20:30:00+00:00",
+    "last_price_usd": 653.99
   },
   "metrics": {
     "evaluated_directional": 46,
