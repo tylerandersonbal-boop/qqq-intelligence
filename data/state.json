@@ -7382,13 +7382,6 @@
   ],
   "articles": [
     {
-      "id": "0dabfffe0f7ee537",
-      "title": "Encryption Cyber Hacking Worries Could Dive Widespread AI Investment (QQQ) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUs4amNSVy1Dd2d1aUJtbzBwWmM2Sk1lanFTVDF0ZTVVTjJwc2VsZVdJV2FQOENtM0ZKSUg0ZHphSDZQOV9DZWxvSmMwRkRWaEQ5R2tOb1NteXFqeEZicXpqYktMR3V3Vnl5ZFdEYi03QnpyZTYyZ3hxQkE1MEE3WmFmX09TN3M2cVpfNEFPNGlVN3ktOVJ2M0ZPSWZ4X3BwVTVrWEhiVjJkLUJKOFE?oc=5",
-      "published": "Tue, 01 Dec 2026 12:30:38 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
       "id": "fb17cd3231a8cdb2",
       "title": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0RGcUFCMmgzeno1ekxPeDJmcE5MLThYRmZLLWRkMjFxd0hmNXRiWnpnQ2p3cGZ1YnFscmZBdC1ncFQ5eUw2VEV4OVVQYkdLZldYYk1CWVd1OVdWRTRlU3pscHFaMElzMkp2MzF2bElzWEdLbHgxbEpoVDNLQnlndDFJYjZUM1VtYWNFSXo2WlFWVXJadGc4VXJueFlTTWhJRUFrdWhOMkJ0SnFLUUE?oc=5",
@@ -7995,7 +7988,7 @@
       "title": "QQQ ETF Slips to $668.34 as Nvidia Drags the Nasdaq-100; $700 Upside Target Hinges on $671 - TradingNEWS",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQODVaWjFLTXhnYWRnekY0RUlOZHM0UHF3RDZBZHVMUGxsbWYtYjlNRlY4TmhQc2xEUml5LWc5UFFfUzROWHRQWV92VGJWanpUamFhUk5UaXJ0dHJZOVZsT21aQUFBV1dIM1RoTENnYjJObTZrVHpsRzRzR2xvLW5lUkdrNHl5WVZaUGhkVmJLVlllVTJMMVdJSlB5U3NhRkh3ZzBzRjJSeWhYZ0h6YVFJSTNKTmlqRnBERWc?oc=5",
       "published": "Wed, 02 Dec 2026 21:57:45 GMT",
-      "topic": "QQQ Nasdaq 100"
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
       "id": "28dd6875851a7585",
@@ -8429,6 +8422,13 @@
       "title": "META_TITLE_QUOTE - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wLXdlSm5MT0hsWEI2RjNWUHB6R3FYWEYzbi0ydDM4NGFScjNIZmYwYlpGQzRVWmdrVHJHcnRJdFdrMkxFczJqYnE2VFNWQQ?oc=5",
       "published": "Thu, 03 Dec 2026 19:30:05 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "5c003bd137ce2be7",
+      "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlMzd3A1ay1uSmJfRDRfdWYwbjluS0k1aTREelBWNy10Zk43dmZHMjg4eUotaXVhcGlXZG5aTDFtTnRYM3ltdndYLU1lR25WOGs3MnU5UFZEcld6X1I3VmRBcjU4cjRpMTRyTGhBcS1qbzZJRG82dVBKQnpldzF3ak5DTGRXVUtLS3NvNmtReTdzVV9rdjYxQ3lDam1RbG5JOXpOa0J1VVMtd1EzUnRhWmxSaUxsZTU2WS14dXBYdWJ4YTAyVk9UWlIxQk1vanVPajFjS1FiNUdiV1VKOS1YRkM4U1hieEQydVlV?oc=5",
+      "published": "Wed, 02 Dec 2026 18:20:27 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -10215,7 +10215,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-04T06:23:04.650720+00:00",
+    "updated_utc": "2026-12-04T07:55:12.983720+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
