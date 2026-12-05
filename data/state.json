@@ -8096,13 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "36428a9c608995bb",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGJSdnFHQ3B6OGM1b3BFS24yTGNfT1VKMjJONUtCek5rRk9FbzU4VHdJb29YZ1BPTnFJemJ4akhkNHJYT0tPVkx5bmN6TXJzOVZZTmstcldsUnVqczhua3Nla1Jfa3JCUFpBQjQzVDU5bExsUElJNF9ZcTdtXzhMY0dYcV9hMjdJNFJqV05kdGFaU08xVTZqUEk3M3RQZEplNnBJdmRSYUpWbW1VclNhUHd6NlJZNTF6Q0tCUG1paXNzalB0QktVajE3QklJM3BZOThnWDlVWUtOb1Ryel9qY1Z6RFV6TU5ncVNMQ0xwMXN3VWUzdkNN?oc=5",
-      "published": "Tue, 01 Dec 2026 18:08:14 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "b5845cda5aa7e73c",
       "title": "Is Bitcoin The 'Nasdaq-100 On Steroids'? Not Quite, Bitwise Exec Claims - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMTZCRjFKVk9FLVltTUh6cDBOZkFxbXZkaE1oWGRzYW0xRVFTUUZMbnhiWlRwNjlUM2hDcS1aRVczV3NOb2hGQjNNZzMxU3Y3V3VYcjhYYmhoNlpFMDNMaXNBS2ltenp6ZTgtdlBWU0Fjb1ZaM21WT19KS2Q1RkV5TDJXeEdLTFo4M3MyTzJTZDJQREZ0MXRtcFJvMmFlUXAybFFmdzhhb2F3eUFBWjd3RnhOM1RnUFpHWDRidmprcm93QnpNcHNzVg?oc=5",
@@ -9144,6 +9137,13 @@
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQSzktYWpjT2hCLWFkeHlqS0lZbGY5SE1IU3ExQ1Z5eHhtTlhaNlRZSUdURzRrdjgwbzNuMDFtLVROTzFOUFdVMWdIQmlCVjF2U0hfckZpVTJadzNrWHpmT2hRYmxJUFN5VERIOUZ5ZmUtdzBhTnplU1NCSEVTSzhQcTNWSFFfWU1Hc095SmZaUEtZZW9GdE5sZFF6X0hKYmpTY045NGYxblB4akZRam1wMV9tM1ctWm1HZG9yM1k1UjJLMmxWTV9aWVRSMEl2ZWQ4SW03X0s4NGlZMnkyWnZ5ejRPdmQ3WWZ6QzY1bFZFUTVWREpwcmswSHJubGc2V25uZEppOWRxemMwLTVWRk5uOUY2NF94Q0R5NnI0UXAtbnU3dHNaNXc?oc=5",
       "published": "Sat, 05 Dec 2026 12:33:45 GMT",
       "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "dfec6d0c88719790",
+      "title": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNEdNMGlhOXBnRGhvbnVrQ3V2eUFGUjkyWFhvZnZFUTg1TllGNHpFbDNLWVdmRnppc0ZKanZyY0k2US10aHJkMFpWb3dqTzRvbTlvblA2QjJjeVo2YnJNeDN5cVk3OUdXVW51VlhzOGlJb2c2Rzd2ZDlxelU0RHlNWUVPa0FxczRPajYzblpaMlYyNUtya0Q2ajIxLVlkUXdTRVNVRFpkUmhLUUhibzg0TDgweG5ZenRreHJpQ1JtVU1mWGgyR2pqbEw3TXl0MHpiY1kxV1RCRDFJb09fRklzUTM3bjdBd2tjMzQyUks1VVRhUE9EQVU3ZUgtS3U4bzhFTWF3?oc=5",
+      "published": "Sat, 05 Dec 2026 16:30:09 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
   "candles": [
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-05T16:06:19.027822+00:00",
+    "updated_utc": "2026-12-05T16:54:57.650808+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
