@@ -8096,13 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "04d396ff1c6e7a7b",
-      "title": "US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wSG1KdDFWRUNRWm9ndDJzdXhVWDNUMjd4elhweHFjOVpvRG1KdG5CeVBvMElaTEtBNGIzXzJLa2U1dnBEdmltREJDb1ppX190emhpZWtEclU5d1FfdS1SZFBqX1k2SkpqeWxCakxRQjYyMzJFdmdxMUQ4UHhndw?oc=5",
-      "published": "Wed, 02 Dec 2026 20:01:22 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "7ba63931ccf2bd03",
       "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027. - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWdudGdWM3RFQmtReEhGaGVOeVFYRVdWZS1XZmFodlphem9KUlN4OXFoQkRjMERKUFdqWVZfX0hQUHBYTEFrd2Zuem9kZ1lYTWU0LUQxdEpFM0kxY3ZhVXZNbUdtT1lOekZGTDNUenFhVW9FcXptOFBTUGZyZ05kS2FnNnM2M2tET3JqQVIzVkl0UQ?oc=5",
@@ -8778,7 +8771,7 @@
       "id": "ad482dc878489128",
       "title": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-      "published": "Thu, 03 Dec 2026 18:20:27 GMT",
+      "published": "Sat, 05 Dec 2026 10:56:13 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     },
     {
@@ -9144,6 +9137,13 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTUlNSHFHYmx2YXdHVC1Dd3ZicHJIRzV0LUVld21OcGJvOGwyMjFVbHhFdUJTYVF1S3BRYm5QbWY5dmNtQ3U2MEJJMU5oYTZuci0yaFV2VjNTQVFWcW9KWDZRSHJCQnFHNmdSSXdYbzYzWnFSZUxjLTZ6aUEtbmNSNkthSHJPcUMyM0FVX3RWUUoyYUplVlc4V2s0cVVwUVVlLWlWVUhTaVhWYy0xSUpQWnhJQmI3YVJfRWhqaXAyczNCMmFmSHZHdEJ6cXE0YW5TdEdhaTFMN3AzSlNiVzgxZEhrQnNQZHNMcWY0c1VEWQ?oc=5",
       "published": "Sat, 05 Dec 2026 09:16:33 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "29a1d38096233dc5",
+      "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYnVOOFkwU2tXUFhVQnVzVVVWY3NwaUtRNUhhSmtIejg0RG5kQWR0cXk2YkNaM3phX1IwUmktazZzUjJxTFN6U29fYW1xRWlPellMbzRUZjZfXzRKdUpTbVQzZkxhS0V3YzZOUmlRQTRjMy03bHBWVU52MHpnaFVpSHpkcVNTQVVDMmktR0xFTEQ1bkRxNjg4M3NHODJwYTNFREJKRUVJcURxVGVZUHlLbHM4S0RxaEhKSUNScWJYYmNtd1NtQ2RaZ0NROVl2X21FUlM3TUZLMF9fYm9sV0JJR29aUUkyaHBKRVFFeWsxT0RqUnRCY3VhSjZTdkNCekI3OUowV0Y1QWpUbkt3X2ltQzdXXzBTTzFmV3hBRQ?oc=5",
+      "published": "Sat, 05 Dec 2026 10:39:54 GMT",
+      "topic": "QQQ Nasdaq 100"
     }
   ],
   "candles": [
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-05T10:37:10.182611+00:00",
+    "updated_utc": "2026-12-05T11:32:26.273306+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
