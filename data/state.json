@@ -8096,13 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "9a119bc52bfd9d0f",
-      "title": "QQQ Jan 2029 330.000 call (QQQ290119C00330000) interactive stock chart - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVGJ6Qmpzdk95VWcycC1NeGN2S1FaWlRVbkM0b0dxVlJpemRxYXBzbnFoZU9VX0NqbVVUWlBUNjl4UFNDb3JGR2w0NHRZaDJ2U3Y2TzBaZk9CaUdjc0xCMjJERXZVT2doa1dZaw?oc=5",
-      "published": "Wed, 02 Dec 2026 15:01:43 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
       "id": "93ac85363bb56e71",
       "title": "QQQ Dec 2026 577.000 call (QQQ261201C00577000) interactive stock chart - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KS3BGcDFsT09KY1FZZ2ktRVZVXzJYSEt3QzdxWVNHVkxtTExfZVR5c1ZsWS1Jem1USXctYXd5OWk1NWF5Qzhxd19ydDd1RUJFTlRoSmQtY3JRbEFIaERjNDRjX3JTUnlUOHQ0Sg?oc=5",
@@ -8743,7 +8736,7 @@
       "id": "818d14721fee4a71",
       "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-      "published": "Fri, 04 Dec 2026 22:10:21 GMT",
+      "published": "Fri, 04 Dec 2026 22:10:11 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
@@ -9143,6 +9136,13 @@
       "title": "3 Things To Look For In The Federal Reserve December Interest Rate Decision (NASDAQ:IEF) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRwTzduR2xUMHptR25jdmJFVzNxM0ZTeXNXY3RIaVZVamtnOVdBa01QM2JWYWdrQ0FRSlpQdEhBRE9hRnVzSUlqakgxZ01fcE5MX0dCZ1BJV0JTWnVoSWRHb0VLM19hVWJIeHZfNzZfTGxCRERxdDVfNWtlbXY1VjZSeEJNXzAzQUJsRngxVVZQMVRLWWRXWk83OXdHbkJtcnhRb3hSOTk4dEs5TVE?oc=5",
       "published": "Fri, 04 Dec 2026 17:10:37 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "d99e34847ec50576",
+      "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanY1U0JRWE1DLXo0blF5T2FlbU1jSmZMM0h3RHE3R1ZaeVBORWZUOGZuNm4zc0VvbmpqQmhRdnlhTk9STEVubWpqWDc4WWVUNlpoVmRSVWNOd0dlMF82ZWRSYzdwMWJraDdUUHpnclVVenFUY3g5bGZDczk5c3BIQkR4bElraTBFUThhU3VzVkVlUE4xY1NYcDFFT2Rmd1NEeHV2X29kcFduaE9XNlRwOWtKS3JpWTdhN3F6WFdB?oc=5",
+      "published": "Sat, 05 Dec 2026 17:40:00 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-05T18:27:00.363283+00:00",
+    "updated_utc": "2026-12-05T19:28:04.877882+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
