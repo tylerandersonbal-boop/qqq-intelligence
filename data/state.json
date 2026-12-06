@@ -8096,13 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "e1490a17e58cd9b3",
-      "title": "A December Rate Hike Could Be Coming. These 3 Dividend Stocks Are Built to Handle It - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2dSaWE1Z2IxV1JyQnJPLUt6NmVQV1NCbG9NOWlhWmpuSVlyRHV2cTN6dUxtbUdNVzg2bnZSUjRxQXJQRFVFaU50T0dNNC1KRE4xTTZRb2VUb1p0eTVJUm9nUTU0Umpyc1kyRnUzck14c0dfd0NoR3pCdmJsREd4ZEZ6WEM2X2h2R3Q5MUY1dEFNYkFXbW5EZFhYemJCNHk0bmZuM2FlSUN3Q0NzcWs0?oc=5",
-      "published": "Thu, 03 Dec 2026 10:04:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "e06f83d8acfd1ea3",
       "title": "The Nasdaq's \"suckers' rally 3.0\" might be reaching a peak as focus shifts to US NFP and FOMC decision - investingLive",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdXJhclR4cEhiZi05OFVSWjNFMk1haDNNeklpN0xWOXpteW9Ka1dDaFViMEtPbHI2THplRE5yWm14cktPcjY2eEoycHktRU5uSmhKNGpBaFprTjZIYnpKSFBPbVVmeUdROS1fRVREb1NUeG54X3NIbFJNMTIwLS1oRnJSZHJtbmQtc09idGQzcEExdk9SZ2thT2RqaWRlQXB6TkVaWFNicElvNGZTQzNsT3JNYXRDY0E3STJGcjd5ejhDRENVQTRHdVJYNi1JQQ?oc=5",
@@ -9144,6 +9137,13 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2R1bWpOaFdHZEhsRHlDS2tIQTM0QmdvN1hmNWxpdFpScVJMUEdDNklXN3V3WmJLaXMtSmxGbkNYT3NnTGlQV0lsbFJDVVhWVzdjelBKRFlNYkRPUE5DWXBZYV83M19HdjRTZnlfMGRBNGduMWpvSWEwYW0wT0s1bmJ6NTNmdHVtY3E2dmJxdUgzemhnMTVqc0gxWFNZaEUxNHlkbzRQUzFvQ1FsQl9Zdw?oc=5",
       "published": "Sun, 06 Dec 2026 06:58:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "4e48711e6ede3d70",
+      "title": "Daily ETF Flows: QQQ Tops the List - ETF.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kZVR6c29wVjJobmgwY2JWMENtZ2Q2WmxRT1YwNTFUSDl4U1k5ZDBMQkpKRk9ZSWFGeWFWM3pya2ZrT3Z1bWgycGxWWmtqXzlCN2RfdmNrX19Zczd6U3RPd0dQZnkwUHdMbmc4MHdac1FiYnNSc1NNNVlET3lDM2c?oc=5",
+      "published": "Fri, 04 Dec 2026 18:29:55 GMT",
+      "topic": "QQQ Nasdaq 100"
     }
   ],
   "candles": [
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-06T08:37:37.324043+00:00",
+    "updated_utc": "2026-12-06T09:31:09.036625+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
