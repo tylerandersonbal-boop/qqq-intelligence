@@ -8096,20 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "0e5b552a03855c56",
-      "title": "Dec 9 Could Be A Huge Day For The Stock Market - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNzFocE1LY0RPbE44d3NNWjZ4ZW1BRmJFSkdndkk0ZE5pNUs0TFBqekRjNVRKR0JZOVdrZUxxM3ZINnhLMmdWYlZzVFk3MW1LT0pta1U2MFB3cEh1WDJUVUx1b0FaQksxX3ZJelVyUnJiYTlzMEFJSFAwMWFVOE01dlZFYzBYWGg3dEF1V2h2MmNIdV9UdVBuNnljaE5CbnlrWlZaZllrQUVKZDRiUXlHU1BSMldTRWxoZXp2Tlo3NGo1M1FGSmEyaGdXTQ?oc=5",
-      "published": "Tue, 01 Dec 2026 22:50:35 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "9afd7095bcfbfe47",
-      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkpWVi1FbV9ycExfa3piUkYxTnpPOUVTaE5PTnBUS3JnZTNwbEVLckFydUdDWmQtZ2l1eHBubmtacGRtWHVLVDBpdDJQcFNZbTlxWUdwTlluNzNaTWRSM1FXMTFsc1NuUTlad1k1Y0ZWZkFrLWxPYlQybjRGYWR6U05QMEJmbFIwblpfbWxVc1BfWnhEbVBpLXNMYw?oc=5",
-      "published": "Thu, 03 Dec 2026 21:14:10 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "97d9bef638e9eceb",
       "title": "Microsoft Corp Share Price - MSFT, RNS News, Articles, Quotes, & Charts (NASDAQ:MSFT) - Proactive financial news",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03c0dfclBfem5nQU9DX1ItMDI0Q3NQdzJ4RmQtQkltazViVnF5QXpHS28xM3kzNVZWaS1SQTNtVnlNVkZQSnc3c3ZFRXRLUjh6cW9tM2lVUjlucTBaMmhwNkVPTnVuNW5GSDRkaUtRcDJWUQ?oc=5",
@@ -9144,6 +9130,20 @@
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xWjA2aVQ0QUtsWU55eWtoLUJleHZFc053VU1hZHM2VFJTNmZHZE9LNVJoZXl6d2JDWXE0?oc=5",
       "published": "Sun, 06 Dec 2026 12:00:00 GMT",
       "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "0ba4208893f67258",
+      "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTZJMUVoZ0JXN0xTLXpHMFZ1dGVLNWdNY2lzcUdDYVJMcE9TeUdYNG9hSTNoQmxNYi1UZmYwU2pQTTdJSVFDV20xZk5mdkhvVUFFQ2o1bXU5WE05RFI5SVVLSzlOVXVhWDJOc1h0ZU5vRHRPQTdXOEJfTXRoNEtqTlNrQTduVzdvTzFVckpzX1Bvem92U2VWdkRfQzJNV3I2Vk5VU3FGYTJHdUw2M3R6b00teUdmNWUxVHEteg?oc=5",
+      "published": "Fri, 04 Dec 2026 21:34:50 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "897ea5c1b1f21e62",
+      "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX3lYUXNzNzJEN0hzdkhiNUI5OC1FYjBnNzdiaW1xNi1aRXhfcU9UdGZXT2RQRjM1X3BrY2duRW1RUEg0VnRiV29hcUdBb3ZIRDFWZlBZM0M1cG5oY2NHdmJ4Y2paMndfcFRLN25CM0IzbjNaMlZ3WDJEOHdpMEJKc0JqYUNySFd4TWtkWDVkakVPUTVtejlZTVVBTVRvM1JGdGRJMQ?oc=5",
+      "published": "Sun, 06 Dec 2026 16:48:02 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-06T20:35:21.471268+00:00",
+    "updated_utc": "2026-12-06T21:27:38.682470+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
