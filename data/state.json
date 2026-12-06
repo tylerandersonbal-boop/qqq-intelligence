@@ -8096,13 +8096,6 @@
   ],
   "articles": [
     {
-      "id": "4f25951f4102065f",
-      "title": "Nvidia Slides After Jensen Huang's Capitol Hill Testimony, Putting One of VGT's Biggest Holdings Under Pressure - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXladjNiQmFtODJZcnZRLXZxcTZhQU8yMkM2NlJZdFNQMURteVBCcHlkck4zRFlucFY4V3V3cVBDX29zYlRzNG80ZGQwU3gzTE5mUGhuMHM4alVyQzFoZFdDU0poSU94SXhHcmxPclZZVnBGc00tRlJtVHF3WmNONjdfRUYyUDhUOXlRM3U4TENuazA2NGpWTGgzVUhhWlRlMkYwNlZ0dHEwdG81NUVPQkNTbFdPcFpCSVNBd0ZQcjlCVlJLTGQxdGNRb2FMT3B1czF1THdXTzFpckRuRURobjZIS3BlbC1xTklJSA?oc=5",
-      "published": "Wed, 02 Dec 2026 20:17:00 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
       "id": "9f821c77a1e7a3ae",
       "title": "Palantir Stock (PLTR) Rises 1.8% to $183.84 (Dec 2) - Gotrade",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2xsZFRkUHB0QlZreW9fREpQdkkwS2VCd2o0RWtObGsxa2szaW9pR0hkVkVlMENWT0FDbG5UU1hQSUZHemVUckwxSGhZTS0wS2Z4c19CTS10VDd1bS1aaWNzdUxuSmZ3eFZjSDQyX0owZmVKaDRrTnZMaFFBVEhXbC1R?oc=5",
@@ -9143,6 +9136,13 @@
       "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzU4SmQzUklZY3U2cTFpazlRNmxOMHVvUEtyWTE4VXhHMG9mcndoMVhsRFZ6R1d6YkhqYmtlOWswODk3MnVrMERfbUphaEJsTGRPSkhRQWtlcTJhUmV0RnI2MmluTTFrTUh3b2hHX1JVUzBPSzFfcjA5T1FNRmtWRkw5NWlsWHRYN1FqSl9RSlM4NjlXZ3E2dFN3TURzWDVrN2dzb0thOTMyc3RDaGVvSTFkSGtGVzBjalRBV3F6dlBGR1ZEZFpnUWVpcXhacF9wMmJXX0NNZ0cxU1E?oc=5",
       "published": "Fri, 04 Dec 2026 12:35:02 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "80de11ab4e11cda6",
+      "title": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0tVR1FVcUlBVzlDbjA2OWlyQlBIWUdzUWRRTVd3akV4NUNic0RQbGd2Nm5BNmp2Rm5tRkNFSDVQMDNkNkZicTJiTmZWcnYzdWFUUEUzN3NDbzR2eXZmS0VRYUQtOFkzLUxMQU9OTWdHbWlHZWhxX2FaSF9IeGRaaXlNQ1RzQ2dQV0hBbw?oc=5",
+      "published": "Fri, 04 Dec 2026 17:25:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -11104,7 +11104,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-06T00:09:31.239377+00:00",
+    "updated_utc": "2026-12-06T01:20:37.787112+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
