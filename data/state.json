@@ -9218,13 +9218,6 @@
   ],
   "articles": [
     {
-      "id": "8046a221ad1a7823",
-      "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEhYVlprNUM0bjBsMWtYM0VpMEYwR2I0ZUd2Q2VmOEV1aXFvUWU1RTlrSFVrMU9wcG9NaWVWWU4zY1B1dExfZmVlN196cEU0RlY5U09aSE8ydjN5RzVmUDVwYVhtY1htMlZ1cmlkRjg5cklGbGJvekFWRER1Q3VGbWoxbXFkaV9OOXFF?oc=5",
-      "published": "Sat, 05 Dec 2026 00:29:00 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
       "id": "5287563f65b4bcca",
       "title": "Faraday Future Intelligent Electric Inc. Receives Nasdaq Delisting Determination and Plans to Request Hearing - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3FUc0FYY0hXQzE5NHJQV2NyNGIxdWZmWEQxeVA2dkR2NjBrNU42X1JFLTNOMFdRTjBwZG14SDRKOWNUV1hiTUROelp4c2RaTmJRMkNGOTAtVzlMNlBvYUlzcGM4dEFwNndRS2NzZmxTdmZOOXJYckFiX093NmJ5ZF9VQWg3Mkt2cmYwWFlFMHFmaERXYnlZX1R6dER3ME56RWg5M1VHUlNFNTF1eURKbDQ1NHpCNUR0MzUwS1hR?oc=5",
@@ -10266,6 +10259,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDVXOXRBdlFCeGtKeWwxemRvaEM2LW54Q25HR1pxeEg0NHJ6NDlNbi0xb3VUNGcyTjV4b2lVRlY2REVwVGZ3dFYtWHEycGNOcDlKTnphcHd1RHV6c3ROUV9nXzdJZVVrNHFlaWtJU05BRkFfXzZJTVlldW5nQmdhdEUwb2p2TkhqWnZGb3JYMVdaaXBfbUoxU3A4STFxaTJBYXJVakdGenNYX3hEdFdtRWhjLWtVaTVOTEtCTlRtOHA?oc=5",
       "published": "Tue, 08 Dec 2026 19:44:19 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "536e2d049490cc27",
+      "title": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1pwLUIxY20xdjU3MzM3and3V2RIYlIzYlpYME9JOEhIdkJvaGMzNGhDRFJXTHNXYWIxTmU4enBrQ0RKdTdCLUU2UjFqZFotQWRPT1JTQ3YzQVB0V0h1eDFrM215bjFPTmRuXzhnaDk4ZWNlWnlJb29talQ4dFNyLXRWWFNCT19EOFE2NzNHalp0Zw?oc=5",
+      "published": "Tue, 08 Dec 2026 18:01:00 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -12226,7 +12226,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-08T21:15:48.512708+00:00",
+    "updated_utc": "2026-12-08T22:15:02.511435+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
