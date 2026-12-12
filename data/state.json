@@ -10541,13 +10541,6 @@
   ],
   "articles": [
     {
-      "id": "ce09680a67356466",
-      "title": "Stocks fall after the U.S. Federal Reserve hikes interest rates and indicates more to come - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeWF2NkhhWW1ZMV9kc2lybkRxb0lXODNIcTNJcmNmZFluSFoyaUJlMlJKQ01wZnQzWjBRQlgwRXRKTHVBQkNjaldjNXZpaXFKT3R6TzZBVWVRSjRIMU5oUWxPR195bFFybXpZWEw5NTBWRTJVb01xOGFNaUF0REFXLUttZmJUSFE5UWNrUDJyZHpVLVpWb09ibkg3NTZaclI3alFwWE1zLUk3VE84T2dJcUkxOUF2eURkV1dxb3REXzhpRm5vVDJZYlNLSTZiOVFqaDJGWEJRaDB1UVZ4?oc=5",
-      "published": "Wed, 09 Dec 2026 19:32:28 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "d7e62cba15019434",
       "title": "Fed Raises Interest Rates By Quarter Point, Forecasts Two Rate Hikes Next Year - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0g0dW5LaWFvWHZlS1hWZklWWFRqdTVOemw0THdXRF8wUExHUENKQzlzdjhwYnh6Z1NJNzQ1SWNDdV9KNTZvaEJBLVQtZ05QbHNjQU54aGlDREt6blBMZTlEbkFiQ1ljX1hjN0dENnBCT2w1RW1YV3NaSFNPSlhBUWlOa0xUeG1RTTcyRGJrdldFa2MzeTNxMVp2Z2lYUmpiS2lpR1hPa3BKUQ?oc=5",
@@ -11588,6 +11581,13 @@
       "title": "Invesco QQQ ETF Rises After Thursday\u2019s AI Selloff \u2014 Here\u2019s Why - TipRanks",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZThNSXV3d29oQUhMOVNVY1pXLVJiTzZxYXBleW94OG5RR0pYaWQwMl85S3Y4ekxqb014M0JZOENmRnh0emFkWkZPYzMxbmJ6bHdrdk5WWlp2cFBKUWVsRmRZSnNXa0pjbDNKOFJVYXVHbzBUMFd5ZWppWElWZTVHTWkxcVNmQnZ6SEpwNm5yMy1mZw?oc=5",
       "published": "Fri, 11 Dec 2026 20:18:20 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "113404e649bb222f",
+      "title": "Thursday's Biggest Fund Casualties: Which of Five Market ETFs Lost Most, ProShares UltraPro QQQ (NASDAQ:TQQQ), Technology Select Sector SPDR Fund (NYSEARCA:XLK), SPDR Gold Shares (NYSEARCA:GLD), iShares Russell 2000 ETF (NYSEARCA: - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQZHlDZFp0THVpMzczNFRvbkZOaFNwZXllZW9vT19KaTJ1dFlMSFZqNFk4WTY2TEFWMnlzb0hGaXByU0xUdG5FSHpnWGFidzZ1OENBNlBVSmxpVVRMNG5nZU9ZVm16c1VoUFVFZHczRWR1UFlDMWMzSURWMkxESnBEald5X2FhckdoNE52dTh5TTNZTV9BdDc5SE04elN6dUJSTC1uZWh0UmEwOGdVNUNJbTI5ZXViNG9XTmtVSHk2Qlo2b2tQM0c1SF9pNTdFWFJIRi02QURGLXdjbzBuaHF2ZmlUWEJrNXBfVEhfcERuemd3M0xTQ3BHMVBSR3pwOXBYcU10OEdKVHpjcmpoTU1PWnBxTXhjZGxxNkdHVmZSQUpWcnZXcGJ5ZWhHNnFfR2dJTmRBdFBFOGk5MVRfTUJDbEZUZ0NPWnhFZEV1dzU5cVlZQ0pxaDY2N2Q5OTBGQkJoQllwdTUzLXNyek5mWTlVOTM2V2tYV0haRmRzRmJtcjlNa0dyUzMzZ2NpZU5rQU5COGdJRThCcXVyNXFYdWpuN29CVG52VUtWY2ZaNg?oc=5",
+      "published": "Fri, 11 Dec 2026 17:36:00 GMT",
       "topic": "QQQ Nasdaq 100"
     }
   ],
@@ -13549,7 +13549,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-12T19:45:06.911899+00:00",
+    "updated_utc": "2026-12-12T20:47:10.430153+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
