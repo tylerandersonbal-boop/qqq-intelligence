@@ -10541,13 +10541,6 @@
   ],
   "articles": [
     {
-      "id": "2c2a9940d5e74034",
-      "title": "Fed Chair Kevin Warsh downplays stock market concerns and reiterates 2% inflation goal - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhMnJjV3Y1T1JTM3FHa3lGSFBFaGJCR0hsLXJoVEU4UWY3WktiNklNTWtHdHdYM1hldERCMnhIbF9qQXZSMWFiVENvUWxPVTM5S0VIZ2V3eEtyMWZYeHhMY3MwRlJhZw?oc=5",
-      "published": "Wed, 09 Dec 2026 21:06:02 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "ce09680a67356466",
       "title": "Stocks fall after the U.S. Federal Reserve hikes interest rates and indicates more to come - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeWF2NkhhWW1ZMV9kc2lybkRxb0lXODNIcTNJcmNmZFluSFoyaUJlMlJKQ01wZnQzWjBRQlgwRXRKTHVBQkNjaldjNXZpaXFKT3R6TzZBVWVRSjRIMU5oUWxPR195bFFybXpZWEw5NTBWRTJVb01xOGFNaUF0REFXLUttZmJUSFE5UWNrUDJyZHpVLVpWb09ibkg3NTZaclI3alFwWE1zLUk3VE84T2dJcUkxOUF2eURkV1dxb3REXzhpRm5vVDJZYlNLSTZiOVFqaDJGWEJRaDB1UVZ4?oc=5",
@@ -11041,7 +11034,7 @@
       "id": "fd235708c754415a",
       "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
-      "published": "Fri, 11 Dec 2026 09:32:36 GMT",
+      "published": "Thu, 10 Dec 2026 22:12:59 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
     },
     {
@@ -11566,7 +11559,7 @@
       "id": "818d14721fee4a71",
       "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-      "published": "Fri, 11 Dec 2026 23:55:16 GMT",
+      "published": "Fri, 11 Dec 2026 18:01:09 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
@@ -11589,6 +11582,13 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSlpfU2tsdzBxWXZyUUhiQmsyU1J5MHVMN1pmM0ItVTZXZlBSZlBYOU1yVklFdmx5VFptNHBlblN4MVFjOHl2RXlpaS1IX1RObkRHNFR6eUtfOEtTdklfbGxKTERiazdTM0lxdVAyXzRvY3lnUlNZcnVfSmJkWjNzUlBnX2FpeU1JQVNaUkJkU0REYVJwd2NhaWp3UzI2QjlZenNhZEc3MkJTWHRqWnRwSGlBRVIyWkdTc3NSTVhuLUpRb2RyT21jV3NuMTRYSGtjWDdhS0FDU0NwMUk?oc=5",
       "published": "Fri, 11 Dec 2026 17:13:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "269e2ce0a9990e3e",
+      "title": "Invesco QQQ ETF Rises After Thursday\u2019s AI Selloff \u2014 Here\u2019s Why - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZThNSXV3d29oQUhMOVNVY1pXLVJiTzZxYXBleW94OG5RR0pYaWQwMl85S3Y4ekxqb014M0JZOENmRnh0emFkWkZPYzMxbmJ6bHdrdk5WWlp2cFBKUWVsRmRZSnNXa0pjbDNKOFJVYXVHbzBUMFd5ZWppWElWZTVHTWkxcVNmQnZ6SEpwNm5yMy1mZw?oc=5",
+      "published": "Fri, 11 Dec 2026 20:18:20 GMT",
+      "topic": "QQQ Nasdaq 100"
     }
   ],
   "candles": [
@@ -13549,7 +13549,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-12T18:24:49.449024+00:00",
+    "updated_utc": "2026-12-12T19:45:06.911899+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
