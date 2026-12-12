@@ -10541,20 +10541,6 @@
   ],
   "articles": [
     {
-      "id": "b27083811950c10f",
-      "title": "Fed Expected to Hike Rates +25bps Today - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91d1dzODhDWnk1S1dKMi1Kc0tzS2R4a3RUN09KR3k2cS02dEJKaFdFWVFIcUQ0NGdtTXQzdXZhVmgtV2RITFUzNy01VldoaW5MdWJZcl9vZzR2TWFLUTNoeGJjbFlkZXJteFBCcGNJOW1VZ0VNZmc?oc=5",
-      "published": "Wed, 09 Dec 2026 14:22:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "4ac519d0d4d175ba",
-      "title": "S&P 500 Falls Before Fed Despite Nvidia\u2019s Rebound: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-      "published": "Wed, 09 Dec 2026 17:10:09 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "a3aaeb24358cced0",
       "title": "Stan Wong\u2019s Top Picks for Dec. 9, 2026 - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHdGUDBBdTZBYXpRTlNUOUhhWTJ0Ylg1UHU0SnJfeFJNWDFwNnppZ1JTT3NPcmhKQnRFLW81SWdjTlpidDlRVzQ0RG1PVy1VMlQzcklLNXhvLWtueWlOOXgxTGNzTlJGaDB2WnpWSzhaekNyNmxvdFZfbFllaDZTYmJ5UjhlTGN1bERB?oc=5",
@@ -11589,6 +11575,20 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
       "published": "Thu, 10 Dec 2026 20:48:00 GMT",
       "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "ec12f282cd551786",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnVWpUeW5MSDU1NzZhbjM0OGNPc09GS0NQTDRMWXdEdUJpMmVuWE11MHhycU5NZzZNYkxwQ19JS2JLWEdyQzNTcUNMMFhMdFBuLXdJMnFJT0ZuRElTdzcxXzBDRTh1dXZKVExpd0lRYXFHWk9WUjdDbHFkOWc?oc=5",
+      "published": "Sat, 12 Dec 2026 09:35:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "e41bafbbe2d97e7c",
+      "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNzhNYTc0VUc1X2tHWTZxM2REWFA0dUpINXdPckduZTV2ZFpZaW9UWlFMaS01R3ZQNGpvQjlETEVYSGpNMmVwVHpRZlJhZmF5TFBTbmh3QUp4RVA4OXFnalRGX1hnSU1OTEptU2RuMFlwV3g0QXNJRWUzRE9XWmZnV1dLYjVXTWpsWjZqYTJDdjdlRkVJQ181a3lpNTBEOWVJbmpaOUQwYzhQdmoxLXc5Tmxjemwtb081YTRmOHlWY0RmWjdCUDFvZks5ZWNHaFRWbVJVTThjSkQxUllMMUdNTU0yR1JUS3BpLW85aUNvNzBuaGQzZ3pSM0hzVnRzYmZDd2hidlRkMVl5SmtoeXc?oc=5",
+      "published": "Fri, 11 Dec 2026 17:05:08 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
   "candles": [
@@ -13549,7 +13549,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-12T09:44:01.558125+00:00",
+    "updated_utc": "2026-12-12T10:47:03.599764+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
