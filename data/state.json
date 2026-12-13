@@ -10541,20 +10541,6 @@
   ],
   "articles": [
     {
-      "id": "f7949336f157e750",
-      "title": "HSBC Sees Major Stock Market Shift Heading Into 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2FCMVNUazVaczg4R0Yxenp6dnhsU3JCYVh1bGlVRzR6MmdzSjVyQzdOSE0zNktxTFNoWnVKenBjRjZCUElvb1NBcHNKbjJ4Q1UxSU00aXBKaGVJM0VxYUdKRUlhU2hqekxPN1A3S2tZN240NWlRV21rRXJFSUFUek9jVFZtdGZhOFNwanNNNjNUaUJXbkhVNg?oc=5",
-      "published": "Wed, 09 Dec 2026 20:42:04 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "80fefc87f16186f9",
-      "title": "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXdPOTBRV3J6WlFCc2NBTDBVZnBYODh0bzRMMER3VzFhTUZBdUlsRjA4S0o0eGJkY2c3Vlp2bFlNMGNReksxUEhSem9GQ1VYcl80b2FBbXlRZUFlb0dHdDc0TjZLamRLMFE3MjZfOG85V2RpNDVyZWE0RGhlWEhPbXc0U2JySkRFYXJ0MWI4QjhJMUE2UEVQMGYzRWp6UjZWODljN2Q5Z19yT0lyZldLRVFWYTNwTHFYbFRBYXpB?oc=5",
-      "published": "Thu, 10 Dec 2026 09:22:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
       "id": "c8b4ac2a36cfd127",
       "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5",
@@ -11589,6 +11575,20 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWhMQWo4Tk5TZTJGSWJsZWI2dzlQVjB5ZFZUeFNTSWFEV1VBXzUzcEc3MWpuOFpvb3pPcnV1bzAtb3JzOXJnQl80eFhSa0tzOHQ4dzZQU25lVkRQY0ZzV2laVG03U0U0VXM4bm9aX0duRUpTVktLa1R2VUo2SnpqZXZxczUyalViX2xBZw?oc=5",
       "published": "Sun, 13 Dec 2026 11:30:00 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "74044e9039761354",
+      "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
+      "published": "Sun, 13 Dec 2026 11:00:06 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "fa28d1c6000548b1",
+      "title": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom - MoneyWise.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
+      "published": "Fri, 11 Dec 2026 23:35:03 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
     }
   ],
   "candles": [
@@ -13549,7 +13549,7 @@
     }
   ],
   "status": {
-    "updated_utc": "2026-12-13T12:37:48.652375+00:00",
+    "updated_utc": "2026-12-13T14:02:20.118104+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
