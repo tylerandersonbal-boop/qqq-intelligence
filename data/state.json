@@ -10951,7 +10951,7 @@
       "origin_utc": "2026-12-14T20:25:00+00:00",
       "recorded_utc": "2026-12-14T20:33:00.072907+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 635.7100219726562,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.5882,
@@ -10980,8 +10980,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": -0.001167,
+        "direction_correct": false,
+        "evaluated_utc": "2026-12-14T21:40:19.580545+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict UP?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": 0.001133,
+            "momentum_60m": -0.001107,
+            "volatility": 0.000796,
+            "volume_ratio": 1.033
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": -0.001167
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": false
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "c777e8bc19112557",
         "31e18863216aaacf",
@@ -10998,31 +11044,12 @@
         "0623abe3c7430be0",
         "fb9d64f2409f751f",
         "015de240a2d5859f"
-      ]
+      ],
+      "entry_bar_utc": "2026-12-14T20:35:00+00:00",
+      "target_utc": "2026-12-14T20:50:00+00:00"
     }
   ],
   "articles": [
-    {
-      "id": "577cc051b3127a1c",
-      "title": "3 Large-Cap Value Funds to Safeguard Your Portfolio as Fed Hikes Rates - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVB4emh4QnFmOHVZbnlGRzIwSmpjYmhfMl9aMVdOb0JWVmlJMTNrcVdxcG5xTVRsNk9tVHNPV3J6T2M3bm9fbnBsanN0bW9PYjlycC0tVEdMZFVQRmtLOXJtZVVZRUN3bFdXY3JpRWRLdGtlbERqekRua05KZndUMFNMOFRSQ0xxVi1uWmg2YnJJa29mOWtEM3hHMEY?oc=5",
-      "published": "Fri, 11 Dec 2026 15:44:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "8c4798da269a77a5",
-      "title": "Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1lfT3dyUkpkNnlJRzNCQ2JFNlhyUHFXbGU4NDMzbm9xajkzVlJFNXZfdk1kQmpmSlJsUk9pU1JqX3pSX09YNFdfZ0x6VzNfRzRVcGpEYUFFZ0ZCbzlZYzdSTklaZjNMSmFqQ3dCRkVaYXd5NW8xclVjenFTLTBLbWNTNUp5ei1WQW9hcjdaRQ?oc=5",
-      "published": "Fri, 11 Dec 2026 17:38:57 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "c9a50fa8f9c3690c",
-      "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZWFMcjhQd0N2dktzdG9KVkg2MGNDYTZ0N2dNUXlMMU0xd08wNTZJNFotVXFUSlpELXZocFhPNlpjS0JsbUNJWnFkeHhIbnoyZkV2WWV1WmkzVmwxM1d5QVdHVUxpa25DTHQ4OWV2YWZZbGZRN1lnaUxPdGdZWkY4azM0VzZEUTJQa3lMNkNPdlNVNm1WeWFHUmlCMDAtMHlFM0FnVExLQjl2akJnamE2TkJfMS1yUmZOZi1FX283UzAydmp4NXVLcEQ1OU1HREVmMEh4cXlNR0ZIbmJIWUxBSVZnZnViTVZaSndmWW52UHhMTFR5SXJZ?oc=5",
-      "published": "Fri, 11 Dec 2026 01:35:19 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
     {
       "id": "4a3221c95638ed2e",
       "title": "Gold Roughly Flat As Investors Assess Fed's Rate Hike Projections - Nasdaq",
@@ -12014,7 +12041,7 @@
       "id": "744c61f6bc8a59f6",
       "title": "Billionaire Charles Schwab\u2019s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNzJlUzJrS1Rfc3k0RHM5bGdZTzJTMzZpNjFfQVQ5d19ycW1KVm45NGVxcll4c1R2emdQTHVBVVF4cW5uMFoxWjBxSEFzTnM2VFVvQVNfSS1QNkg5TkUzQnNNeElZQU1MazdmRkp0OTFCakxZQ3pxZTF1Q2E2SnY5LW1ZZTd1T3ZmOVpfWXRaekFqc3gtMldjOHhTMGFDRHh4d2R1c1hMejBtQm95OGVod0JVdlljVUdyMF9WN2JBRFdpWDZ2OGRNekZuLUpuMlVkbVV4ejl6OVdweEQyYlhCMG0xU3J1SjdtYWJ4VG5iZFp6d0FRT19BRFRQMmJLalh3am5hamRsNHRjODhURnlrVWFuTUJCQmhpVHlnTVRyUWhxd2lyM0NXNlE2V05mc2t1M01ISlo2d1dLNjc0MERn?oc=5",
-      "published": "Mon, 14 Dec 2026 17:48:04 GMT",
+      "published": "Mon, 14 Dec 2026 18:01:12 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     },
     {
@@ -12050,6 +12077,27 @@
       "title": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027 - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWtvY2c3R0RoNEVlNGRGWDBKMk0xYjF1TnZ4OXMxR2dQQWhZSTBVYy1MT0RmYjR6dnBsYkdUdmFCWHYxU1laVG1lVExrc2d0Z1hBVnBjNENoTTlxSHJtOEhMc0poWXRlVV93M194R1V0eEg2cDA1ZC1lTWhIbTFqV3p5ZVpHTDg5R0hTeE9oYzhfdHJDNFJN?oc=5",
       "published": "Mon, 14 Dec 2026 19:05:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "b4fed282b9b8a0c5",
+      "title": "Anthropic added to QQQ Dec. 21, what you may need to know: Larry Berman - BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkJCWlQxWW5YLWRwVTloV2ZrZkdmbWJsSE5LaDlvc1F2Y2lNN0VoOTkwdWhQNDlaVlBKYnlpZDZva3RnLXZBUGdydjgwV3UxOUhyUnRzdGE4ZFNfMmoxTE9IeUg4bnlwek5ZMXZ3MXVLUmplZUlXNjhPeEw2NnhiWDVMSHl6OU5vLWNNdUJGRzlLczJZZ2ZKbkowVHNNUk0yUEJXaGdOdUdOOGltMmlRNjdiazJFUWZoTmtxazdzVTh3clJp?oc=5",
+      "published": "Mon, 14 Dec 2026 21:06:51 GMT",
+      "topic": "QQQ Nasdaq 100"
+    },
+    {
+      "id": "562a31844e4e50b1",
+      "title": "3 Reasons for AI Optimism: Agents, Inflation, Productivity - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVU9lUHZ0Uk9QOGd6bVdUVGhXQU9pS1dLZ3ZjQUtaQlJvUE03R25FckxEb0JfSzVtaWsteFNLbXJRNS1IdTI0MWJUOHBlaVlmY094bVhEd2hERUNqYzJpaFFEMmRDTEhydXBFTkNOSzFQMW9qQ1E1WFpJTHRTWkJiNnkzbUVhQnMwdU0w?oc=5",
+      "published": "Mon, 14 Dec 2026 16:58:00 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "57273f9dae0e6234",
+      "title": "Oracle Earnings: Will ORCL Stock Pop Or Drop? The Probabilities - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGRsTEthWHNmVmpaSUVQTTROeU11dE0zYUE0eHpXSkhLNU9KTWNjcFppczNBb2o4cWp3TE9VTzYxWFFjb2J4ZldLSjhhQy1iUF9FTUFGQmlGYU8zdkU2VUNxang3b2UwZ215c1p5UnRSLXg5dnhxa3V3blR6SXdxVFFQRDRKRE9zZzE3amg2eGNTeUVfRE5wS0tXUDRjVi1oMDVXajJZaGVoWTk2QkE?oc=5",
+      "published": "Mon, 14 Dec 2026 20:30:13 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -12102,37 +12150,37 @@
     {
       "time": "2026-12-08T15:15:00+00:00",
       "close": 648.02,
-      "volume": 503691
+      "volume": 503673
     },
     {
       "time": "2026-12-08T15:20:00+00:00",
       "close": 647.19,
-      "volume": 599466
+      "volume": 599484
     },
     {
       "time": "2026-12-08T15:25:00+00:00",
       "close": 646.75,
-      "volume": 380415
+      "volume": 380390
     },
     {
       "time": "2026-12-08T15:30:00+00:00",
       "close": 647.03,
-      "volume": 334387
+      "volume": 334424
     },
     {
       "time": "2026-12-08T15:35:00+00:00",
       "close": 646.0701,
-      "volume": 524137
+      "volume": 524129
     },
     {
       "time": "2026-12-08T15:40:00+00:00",
       "close": 645.14,
-      "volume": 805002
+      "volume": 805000
     },
     {
       "time": "2026-12-08T15:45:00+00:00",
       "close": 646.125,
-      "volume": 570930
+      "volume": 570928
     },
     {
       "time": "2026-12-08T15:50:00+00:00",
@@ -12142,12 +12190,12 @@
     {
       "time": "2026-12-08T15:55:00+00:00",
       "close": 644.8378,
-      "volume": 390440
+      "volume": 390465
     },
     {
       "time": "2026-12-08T16:00:00+00:00",
       "close": 644.23,
-      "volume": 558459
+      "volume": 558434
     },
     {
       "time": "2026-12-08T16:05:00+00:00",
@@ -12177,32 +12225,32 @@
     {
       "time": "2026-12-08T16:30:00+00:00",
       "close": 644.385,
-      "volume": 0
+      "volume": 223417
     },
     {
       "time": "2026-12-08T16:35:00+00:00",
       "close": 645.4,
-      "volume": 14644420
+      "volume": 274280
     },
     {
       "time": "2026-12-08T16:40:00+00:00",
       "close": 645.86,
-      "volume": 264447
+      "volume": 264446
     },
     {
       "time": "2026-12-08T16:45:00+00:00",
       "close": 645.74,
-      "volume": 0
+      "volume": 197972
     },
     {
       "time": "2026-12-08T16:50:00+00:00",
       "close": 647.115,
-      "volume": 15581248
+      "volume": 474411
     },
     {
       "time": "2026-12-08T16:55:00+00:00",
       "close": 646.46,
-      "volume": 382084
+      "volume": 382083
     },
     {
       "time": "2026-12-08T17:00:00+00:00",
@@ -12212,12 +12260,12 @@
     {
       "time": "2026-12-08T17:05:00+00:00",
       "close": 646.64,
-      "volume": 284480
+      "volume": 284479
     },
     {
       "time": "2026-12-08T17:10:00+00:00",
       "close": 646.8863,
-      "volume": 303755
+      "volume": 303756
     },
     {
       "time": "2026-12-08T17:15:00+00:00",
@@ -12262,12 +12310,12 @@
     {
       "time": "2026-12-08T17:55:00+00:00",
       "close": 649.45,
-      "volume": 241208
+      "volume": 241203
     },
     {
       "time": "2026-12-08T18:00:00+00:00",
       "close": 649.395,
-      "volume": 306071
+      "volume": 306076
     },
     {
       "time": "2026-12-08T18:05:00+00:00",
@@ -12352,12 +12400,12 @@
     {
       "time": "2026-12-08T19:25:00+00:00",
       "close": 649.27,
-      "volume": 179398
+      "volume": 179300
     },
     {
       "time": "2026-12-08T19:30:00+00:00",
       "close": 648.1,
-      "volume": 417323
+      "volume": 417421
     },
     {
       "time": "2026-12-08T19:35:00+00:00",
@@ -12392,12 +12440,12 @@
     {
       "time": "2026-12-08T20:05:00+00:00",
       "close": 650.175,
-      "volume": 402373
+      "volume": 402161
     },
     {
       "time": "2026-12-08T20:10:00+00:00",
       "close": 650.24,
-      "volume": 558892
+      "volume": 559104
     },
     {
       "time": "2026-12-08T20:15:00+00:00",
@@ -12407,12 +12455,12 @@
     {
       "time": "2026-12-08T20:20:00+00:00",
       "close": 650.065,
-      "volume": 394369
+      "volume": 394448
     },
     {
       "time": "2026-12-08T20:25:00+00:00",
       "close": 649.97,
-      "volume": 273652
+      "volume": 273573
     },
     {
       "time": "2026-12-08T20:30:00+00:00",
@@ -12452,12 +12500,12 @@
     {
       "time": "2026-12-09T14:35:00+00:00",
       "close": 651.8,
-      "volume": 1022178
+      "volume": 1021977
     },
     {
       "time": "2026-12-09T14:40:00+00:00",
       "close": 652.115,
-      "volume": 542501
+      "volume": 542702
     },
     {
       "time": "2026-12-09T14:45:00+00:00",
@@ -12472,12 +12520,12 @@
     {
       "time": "2026-12-09T14:55:00+00:00",
       "close": 653.415,
-      "volume": 591919
+      "volume": 591921
     },
     {
       "time": "2026-12-09T15:00:00+00:00",
       "close": 653.77,
-      "volume": 573630
+      "volume": 573628
     },
     {
       "time": "2026-12-09T15:05:00+00:00",
@@ -12492,12 +12540,12 @@
     {
       "time": "2026-12-09T15:15:00+00:00",
       "close": 653.31,
-      "volume": 481754
+      "volume": 0
     },
     {
       "time": "2026-12-09T15:20:00+00:00",
       "close": 653.15,
-      "volume": 323584
+      "volume": 8467957
     },
     {
       "time": "2026-12-09T15:25:00+00:00",
@@ -12522,12 +12570,12 @@
     {
       "time": "2026-12-09T15:45:00+00:00",
       "close": 654.21,
-      "volume": 0
+      "volume": 310243
     },
     {
       "time": "2026-12-09T15:50:00+00:00",
       "close": 654.1119,
-      "volume": 11707713
+      "volume": 272441
     },
     {
       "time": "2026-12-09T15:55:00+00:00",
@@ -12552,12 +12600,12 @@
     {
       "time": "2026-12-09T16:15:00+00:00",
       "close": 653.435,
-      "volume": 191725
+      "volume": 191763
     },
     {
       "time": "2026-12-09T16:20:00+00:00",
       "close": 653.15,
-      "volume": 234527
+      "volume": 234489
     },
     {
       "time": "2026-12-09T16:25:00+00:00",
@@ -12582,7 +12630,7 @@
     {
       "time": "2026-12-09T16:45:00+00:00",
       "close": 651.8999,
-      "volume": 479601
+      "volume": 479594
     },
     {
       "time": "2026-12-09T16:50:00+00:00",
@@ -12592,12 +12640,12 @@
     {
       "time": "2026-12-09T16:55:00+00:00",
       "close": 650.14,
-      "volume": 14796005
+      "volume": 14796004
     },
     {
       "time": "2026-12-09T17:00:00+00:00",
       "close": 650.879,
-      "volume": 301951
+      "volume": 301952
     },
     {
       "time": "2026-12-09T17:05:00+00:00",
@@ -12607,12 +12655,12 @@
     {
       "time": "2026-12-09T17:10:00+00:00",
       "close": 650.4996,
-      "volume": 335217
+      "volume": 335261
     },
     {
       "time": "2026-12-09T17:15:00+00:00",
       "close": 650.32,
-      "volume": 186319
+      "volume": 186275
     },
     {
       "time": "2026-12-09T17:20:00+00:00",
@@ -12732,12 +12780,12 @@
     {
       "time": "2026-12-09T19:15:00+00:00",
       "close": 646.62,
-      "volume": 0
+      "volume": 742751
     },
     {
       "time": "2026-12-09T19:20:00+00:00",
       "close": 646.208,
-      "volume": 23537813
+      "volume": 486947
     },
     {
       "time": "2026-12-09T19:25:00+00:00",
@@ -12751,18 +12799,18 @@
     },
     {
       "time": "2026-12-09T19:35:00+00:00",
-      "close": 649.46,
-      "volume": 1455398
+      "close": 649.4608,
+      "volume": 1454958
     },
     {
       "time": "2026-12-09T19:40:00+00:00",
       "close": 648.67,
-      "volume": 905515
+      "volume": 905945
     },
     {
       "time": "2026-12-09T19:45:00+00:00",
       "close": 647.33,
-      "volume": 635638
+      "volume": 635648
     },
     {
       "time": "2026-12-09T19:50:00+00:00",
@@ -12842,17 +12890,17 @@
     {
       "time": "2026-12-10T14:35:00+00:00",
       "close": 654.63,
-      "volume": 1318876
+      "volume": 1318896
     },
     {
       "time": "2026-12-10T14:40:00+00:00",
       "close": 655.45,
-      "volume": 1251544
+      "volume": 1250425
     },
     {
       "time": "2026-12-10T14:45:00+00:00",
       "close": 654.1706,
-      "volume": 1309427
+      "volume": 1310526
     },
     {
       "time": "2026-12-10T14:50:00+00:00",
@@ -12867,12 +12915,12 @@
     {
       "time": "2026-12-10T15:00:00+00:00",
       "close": 650.605,
-      "volume": 1035239
+      "volume": 1035393
     },
     {
       "time": "2026-12-10T15:05:00+00:00",
       "close": 650.42,
-      "volume": 1131809
+      "volume": 1131655
     },
     {
       "time": "2026-12-10T15:10:00+00:00",
@@ -12897,12 +12945,12 @@
     {
       "time": "2026-12-10T15:30:00+00:00",
       "close": 642.82,
-      "volume": 941705
+      "volume": 941668
     },
     {
       "time": "2026-12-10T15:35:00+00:00",
       "close": 644.08,
-      "volume": 620596
+      "volume": 620633
     },
     {
       "time": "2026-12-10T15:40:00+00:00",
@@ -12927,12 +12975,12 @@
     {
       "time": "2026-12-10T16:00:00+00:00",
       "close": 640.99,
-      "volume": 911563
+      "volume": 911552
     },
     {
       "time": "2026-12-10T16:05:00+00:00",
       "close": 642.01,
-      "volume": 640578
+      "volume": 640589
     },
     {
       "time": "2026-12-10T16:10:00+00:00",
@@ -12952,12 +13000,12 @@
     {
       "time": "2026-12-10T16:25:00+00:00",
       "close": 642.18,
-      "volume": 268805
+      "volume": 268806
     },
     {
       "time": "2026-12-10T16:30:00+00:00",
       "close": 641.97,
-      "volume": 273852
+      "volume": 273851
     },
     {
       "time": "2026-12-10T16:35:00+00:00",
@@ -12967,27 +13015,27 @@
     {
       "time": "2026-12-10T16:40:00+00:00",
       "close": 640.1001,
-      "volume": 480944
+      "volume": 0
     },
     {
       "time": "2026-12-10T16:45:00+00:00",
       "close": 639.54,
-      "volume": 660818
+      "volume": 26237898
     },
     {
       "time": "2026-12-10T16:50:00+00:00",
       "close": 641.42,
-      "volume": 500162
+      "volume": 500212
     },
     {
       "time": "2026-12-10T16:55:00+00:00",
       "close": 640.38,
-      "volume": 415981
+      "volume": 415836
     },
     {
       "time": "2026-12-10T17:00:00+00:00",
       "close": 641.14,
-      "volume": 398968
+      "volume": 399063
     },
     {
       "time": "2026-12-10T17:05:00+00:00",
@@ -13037,12 +13085,12 @@
     {
       "time": "2026-12-10T17:50:00+00:00",
       "close": 638.485,
-      "volume": 167604
+      "volume": 167685
     },
     {
       "time": "2026-12-10T17:55:00+00:00",
       "close": 637.295,
-      "volume": 330372
+      "volume": 330291
     },
     {
       "time": "2026-12-10T18:00:00+00:00",
@@ -13062,12 +13110,12 @@
     {
       "time": "2026-12-10T18:15:00+00:00",
       "close": 636.6197,
-      "volume": 247418
+      "volume": 247563
     },
     {
       "time": "2026-12-10T18:20:00+00:00",
       "close": 636.335,
-      "volume": 245030
+      "volume": 244885
     },
     {
       "time": "2026-12-10T18:25:00+00:00",
@@ -13082,27 +13130,27 @@
     {
       "time": "2026-12-10T18:35:00+00:00",
       "close": 634.4776,
-      "volume": 496116
+      "volume": 496206
     },
     {
       "time": "2026-12-10T18:40:00+00:00",
-      "close": 634.9375,
-      "volume": 532467
+      "close": 634.9396,
+      "volume": 532287
     },
     {
       "time": "2026-12-10T18:45:00+00:00",
       "close": 635.08,
-      "volume": 575606
+      "volume": 575696
     },
     {
       "time": "2026-12-10T18:50:00+00:00",
       "close": 635.81,
-      "volume": 490254
+      "volume": 490283
     },
     {
       "time": "2026-12-10T18:55:00+00:00",
       "close": 635.14,
-      "volume": 387843
+      "volume": 387814
     },
     {
       "time": "2026-12-10T19:00:00+00:00",
@@ -13142,17 +13190,17 @@
     {
       "time": "2026-12-10T19:35:00+00:00",
       "close": 636.2,
-      "volume": 440648
+      "volume": 440665
     },
     {
       "time": "2026-12-10T19:40:00+00:00",
       "close": 635.13,
-      "volume": 479650
+      "volume": 479611
     },
     {
       "time": "2026-12-10T19:45:00+00:00",
       "close": 635.54,
-      "volume": 255544
+      "volume": 255566
     },
     {
       "time": "2026-12-10T19:50:00+00:00",
@@ -13167,12 +13215,12 @@
     {
       "time": "2026-12-10T20:00:00+00:00",
       "close": 634.505,
-      "volume": 334208
+      "volume": 333853
     },
     {
       "time": "2026-12-10T20:05:00+00:00",
       "close": 634.78,
-      "volume": 262530
+      "volume": 262885
     },
     {
       "time": "2026-12-10T20:10:00+00:00",
@@ -13182,12 +13230,12 @@
     {
       "time": "2026-12-10T20:15:00+00:00",
       "close": 634.5,
-      "volume": 611071
+      "volume": 610756
     },
     {
       "time": "2026-12-10T20:20:00+00:00",
       "close": 633.7606,
-      "volume": 340400
+      "volume": 340715
     },
     {
       "time": "2026-12-10T20:25:00+00:00",
@@ -13202,12 +13250,12 @@
     {
       "time": "2026-12-10T20:35:00+00:00",
       "close": 635.9882,
-      "volume": 1470215
+      "volume": 1470481
     },
     {
       "time": "2026-12-10T20:40:00+00:00",
       "close": 635.485,
-      "volume": 541946
+      "volume": 541680
     },
     {
       "time": "2026-12-10T20:45:00+00:00",
@@ -13217,12 +13265,12 @@
     {
       "time": "2026-12-10T20:50:00+00:00",
       "close": 633.36,
-      "volume": 1460802
+      "volume": 1460792
     },
     {
       "time": "2026-12-10T20:55:00+00:00",
       "close": 632.42,
-      "volume": 4274790
+      "volume": 4274800
     },
     {
       "time": "2026-12-11T14:30:00+00:00",
@@ -13267,12 +13315,12 @@
     {
       "time": "2026-12-11T15:10:00+00:00",
       "close": 635.09,
-      "volume": 791519
+      "volume": 791595
     },
     {
       "time": "2026-12-11T15:15:00+00:00",
       "close": 633.79,
-      "volume": 466982
+      "volume": 466906
     },
     {
       "time": "2026-12-11T15:20:00+00:00",
@@ -13286,13 +13334,13 @@
     },
     {
       "time": "2026-12-11T15:30:00+00:00",
-      "close": 638.42,
-      "volume": 823871
+      "close": 638.421,
+      "volume": 825871
     },
     {
       "time": "2026-12-11T15:35:00+00:00",
       "close": 637.99,
-      "volume": 663249
+      "volume": 661249
     },
     {
       "time": "2026-12-11T15:40:00+00:00",
@@ -13307,12 +13355,12 @@
     {
       "time": "2026-12-11T15:50:00+00:00",
       "close": 639.81,
-      "volume": 463514
+      "volume": 463634
     },
     {
       "time": "2026-12-11T15:55:00+00:00",
       "close": 640.21,
-      "volume": 1040405
+      "volume": 1040285
     },
     {
       "time": "2026-12-11T16:00:00+00:00",
@@ -13342,12 +13390,12 @@
     {
       "time": "2026-12-11T16:25:00+00:00",
       "close": 643.54,
-      "volume": 566862
+      "volume": 566506
     },
     {
       "time": "2026-12-11T16:30:00+00:00",
       "close": 644.48,
-      "volume": 959682
+      "volume": 960038
     },
     {
       "time": "2026-12-11T16:35:00+00:00",
@@ -13367,12 +13415,12 @@
     {
       "time": "2026-12-11T16:50:00+00:00",
       "close": 642.1553,
-      "volume": 492704
+      "volume": 0
     },
     {
       "time": "2026-12-11T16:55:00+00:00",
       "close": 642.54,
-      "volume": 470234
+      "volume": 25792653
     },
     {
       "time": "2026-12-11T17:00:00+00:00",
@@ -13387,12 +13435,12 @@
     {
       "time": "2026-12-11T17:10:00+00:00",
       "close": 643.25,
-      "volume": 317033
+      "volume": 317085
     },
     {
       "time": "2026-12-11T17:15:00+00:00",
       "close": 642.4304,
-      "volume": 435339
+      "volume": 435287
     },
     {
       "time": "2026-12-11T17:20:00+00:00",
@@ -13422,22 +13470,22 @@
     {
       "time": "2026-12-11T17:45:00+00:00",
       "close": 642.93,
-      "volume": 510567
+      "volume": 510375
     },
     {
       "time": "2026-12-11T17:50:00+00:00",
       "close": 643.7,
-      "volume": 255693
+      "volume": 255885
     },
     {
       "time": "2026-12-11T17:55:00+00:00",
       "close": 643.67,
-      "volume": 224528
+      "volume": 224498
     },
     {
       "time": "2026-12-11T18:00:00+00:00",
       "close": 643.245,
-      "volume": 215662
+      "volume": 215692
     },
     {
       "time": "2026-12-11T18:05:00+00:00",
@@ -13551,13 +13599,13 @@
     },
     {
       "time": "2026-12-11T19:55:00+00:00",
-      "close": 641.12,
-      "volume": 308674
+      "close": 641.13,
+      "volume": 308714
     },
     {
       "time": "2026-12-11T20:00:00+00:00",
       "close": 640.4816,
-      "volume": 467435
+      "volume": 467395
     },
     {
       "time": "2026-12-11T20:05:00+00:00",
@@ -13567,12 +13615,12 @@
     {
       "time": "2026-12-11T20:10:00+00:00",
       "close": 639.23,
-      "volume": 422545
+      "volume": 422525
     },
     {
       "time": "2026-12-11T20:15:00+00:00",
       "close": 639.915,
-      "volume": 427774
+      "volume": 427794
     },
     {
       "time": "2026-12-11T20:20:00+00:00",
@@ -13622,12 +13670,12 @@
     {
       "time": "2026-12-14T14:35:00+00:00",
       "close": 648.5001,
-      "volume": 822407
+      "volume": 822469
     },
     {
       "time": "2026-12-14T14:40:00+00:00",
       "close": 648.49,
-      "volume": 912112
+      "volume": 911642
     },
     {
       "time": "2026-12-14T14:45:00+00:00",
@@ -13637,7 +13685,7 @@
     {
       "time": "2026-12-14T14:50:00+00:00",
       "close": 648.42,
-      "volume": 522310
+      "volume": 522507
     },
     {
       "time": "2026-12-14T14:55:00+00:00",
@@ -13657,27 +13705,27 @@
     {
       "time": "2026-12-14T15:10:00+00:00",
       "close": 647.085,
-      "volume": 8050869
+      "volume": 15518286
     },
     {
       "time": "2026-12-14T15:15:00+00:00",
       "close": 648.03,
-      "volume": 8068530
+      "volume": 323238
     },
     {
       "time": "2026-12-14T15:20:00+00:00",
       "close": 648.36,
-      "volume": 8419435
+      "volume": 8419450
     },
     {
       "time": "2026-12-14T15:25:00+00:00",
       "close": 647.9,
-      "volume": 274038
+      "volume": 17222774
     },
     {
       "time": "2026-12-14T15:30:00+00:00",
       "close": 647.17,
-      "volume": 549881
+      "volume": 9231619
     },
     {
       "time": "2026-12-14T15:35:00+00:00",
@@ -13692,42 +13740,42 @@
     {
       "time": "2026-12-14T15:45:00+00:00",
       "close": 645.9395,
-      "volume": 21195463
+      "volume": 10875347
     },
     {
       "time": "2026-12-14T15:50:00+00:00",
       "close": 645.412,
-      "volume": 21760499
+      "volume": 379028
     },
     {
       "time": "2026-12-14T15:55:00+00:00",
       "close": 645.485,
-      "volume": 11455765
+      "volume": 334221
     },
     {
       "time": "2026-12-14T16:00:00+00:00",
       "close": 645.9394,
-      "volume": 11874876
+      "volume": 11875156
     },
     {
       "time": "2026-12-14T16:05:00+00:00",
       "close": 645.445,
-      "volume": 270354
+      "volume": 12257314
     },
     {
       "time": "2026-12-14T16:10:00+00:00",
       "close": 645.37,
-      "volume": 273345
+      "volume": 273351
     },
     {
       "time": "2026-12-14T16:15:00+00:00",
       "close": 646.16,
-      "volume": 12786588
+      "volume": 12786874
     },
     {
       "time": "2026-12-14T16:20:00+00:00",
       "close": 644.8401,
-      "volume": 13020239
+      "volume": 25897595
     },
     {
       "time": "2026-12-14T16:25:00+00:00",
@@ -13737,7 +13785,7 @@
     {
       "time": "2026-12-14T16:30:00+00:00",
       "close": 642.62,
-      "volume": 545480
+      "volume": 14217879
     },
     {
       "time": "2026-12-14T16:35:00+00:00",
@@ -13751,23 +13799,23 @@
     },
     {
       "time": "2026-12-14T16:45:00+00:00",
-      "close": 639.35,
-      "volume": 628338
+      "close": 639.37,
+      "volume": 628448
     },
     {
       "time": "2026-12-14T16:50:00+00:00",
       "close": 639.7188,
-      "volume": 681230
+      "volume": 681521
     },
     {
       "time": "2026-12-14T16:55:00+00:00",
       "close": 639.69,
-      "volume": 390081
+      "volume": 16438371
     },
     {
       "time": "2026-12-14T17:00:00+00:00",
       "close": 639.95,
-      "volume": 277434
+      "volume": 277727
     },
     {
       "time": "2026-12-14T17:05:00+00:00",
@@ -13777,12 +13825,12 @@
     {
       "time": "2026-12-14T17:10:00+00:00",
       "close": 638.4132,
-      "volume": 553752
+      "volume": 18273349
     },
     {
       "time": "2026-12-14T17:15:00+00:00",
       "close": 636.84,
-      "volume": 18302463
+      "volume": 543504
     },
     {
       "time": "2026-12-14T17:20:00+00:00",
@@ -13792,7 +13840,7 @@
     {
       "time": "2026-12-14T17:25:00+00:00",
       "close": 635.19,
-      "volume": 20275070
+      "volume": 825647
     },
     {
       "time": "2026-12-14T17:30:00+00:00",
@@ -13807,32 +13855,32 @@
     {
       "time": "2026-12-14T17:40:00+00:00",
       "close": 637.1629,
-      "volume": 348694
+      "volume": 348577
     },
     {
       "time": "2026-12-14T17:45:00+00:00",
       "close": 637.6298,
-      "volume": 318437
+      "volume": 318462
     },
     {
       "time": "2026-12-14T17:50:00+00:00",
       "close": 636.62,
-      "volume": 159312
+      "volume": 159210
     },
     {
       "time": "2026-12-14T17:55:00+00:00",
-      "close": 636.04,
-      "volume": 289722
+      "close": 636.046,
+      "volume": 289402
     },
     {
       "time": "2026-12-14T18:00:00+00:00",
       "close": 635.7846,
-      "volume": 186317
+      "volume": 186739
     },
     {
       "time": "2026-12-14T18:05:00+00:00",
       "close": 636.815,
-      "volume": 22504463
+      "volume": 201837
     },
     {
       "time": "2026-12-14T18:10:00+00:00",
@@ -13867,7 +13915,7 @@
     {
       "time": "2026-12-14T18:40:00+00:00",
       "close": 639.575,
-      "volume": 401808
+      "volume": 401783
     },
     {
       "time": "2026-12-14T18:45:00+00:00",
@@ -13882,7 +13930,7 @@
     {
       "time": "2026-12-14T18:55:00+00:00",
       "close": 638.54,
-      "volume": 25554335
+      "volume": 25554336
     },
     {
       "time": "2026-12-14T19:00:00+00:00",
@@ -13912,7 +13960,7 @@
     {
       "time": "2026-12-14T19:25:00+00:00",
       "close": 637.055,
-      "volume": 207170
+      "volume": 207172
     },
     {
       "time": "2026-12-14T19:30:00+00:00",
@@ -13927,22 +13975,22 @@
     {
       "time": "2026-12-14T19:40:00+00:00",
       "close": 638.13,
-      "volume": 148091
+      "volume": 149026
     },
     {
       "time": "2026-12-14T19:45:00+00:00",
       "close": 637.76,
-      "volume": 245267
+      "volume": 245036
     },
     {
       "time": "2026-12-14T19:50:00+00:00",
       "close": 637.39,
-      "volume": 1173352
+      "volume": 29091584
     },
     {
       "time": "2026-12-14T19:55:00+00:00",
       "close": 637.41,
-      "volume": 145162
+      "volume": 145192
     },
     {
       "time": "2026-12-14T20:00:00+00:00",
@@ -13951,18 +13999,18 @@
     },
     {
       "time": "2026-12-14T20:05:00+00:00",
-      "close": 636.51,
-      "volume": 179007
+      "close": 636.52,
+      "volume": 179088
     },
     {
       "time": "2026-12-14T20:10:00+00:00",
       "close": 635.63,
-      "volume": 207191
+      "volume": 207095
     },
     {
       "time": "2026-12-14T20:15:00+00:00",
       "close": 635.97,
-      "volume": 292157
+      "volume": 292172
     },
     {
       "time": "2026-12-14T20:20:00+00:00",
@@ -13972,23 +14020,58 @@
     {
       "time": "2026-12-14T20:25:00+00:00",
       "close": 636.35,
-      "volume": 298436
+      "volume": 298416
+    },
+    {
+      "time": "2026-12-14T20:30:00+00:00",
+      "close": 635.27,
+      "volume": 263398
+    },
+    {
+      "time": "2026-12-14T20:35:00+00:00",
+      "close": 635.71,
+      "volume": 289505
+    },
+    {
+      "time": "2026-12-14T20:40:00+00:00",
+      "close": 635.52,
+      "volume": 257820
+    },
+    {
+      "time": "2026-12-14T20:45:00+00:00",
+      "close": 635.57,
+      "volume": 554549
+    },
+    {
+      "time": "2026-12-14T20:50:00+00:00",
+      "close": 634.9683,
+      "volume": 842280
+    },
+    {
+      "time": "2026-12-14T20:55:00+00:00",
+      "close": 631.76,
+      "volume": 2643501
+    },
+    {
+      "time": "2026-12-14T21:00:00+00:00",
+      "close": 631.8,
+      "volume": 0
     }
   ],
   "status": {
-    "updated_utc": "2026-12-14T20:33:00.072907+00:00",
+    "updated_utc": "2026-12-14T21:40:19.580545+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-12-14T20:25:00+00:00",
-    "last_price_usd": 636.35
+    "last_candle_utc": "2026-12-14T21:00:00+00:00",
+    "last_price_usd": 631.8
   },
   "metrics": {
-    "evaluated_directional": 70,
-    "direction_accuracy": 0.457,
+    "evaluated_directional": 71,
+    "direction_accuracy": 0.451,
     "note": "Exploratory, overlapping forecasts; NOT a valid independent out-of-sample backtest."
   }
 }
