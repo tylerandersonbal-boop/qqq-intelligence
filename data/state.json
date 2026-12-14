@@ -10747,7 +10747,7 @@
       "origin_utc": "2026-12-14T17:45:00+00:00",
       "recorded_utc": "2026-12-14T17:54:32.121036+00:00",
       "horizon_candles": 3,
-      "entry_price": null,
+      "entry_price": 636.0460205078125,
       "scoring_version": "forward_v2",
       "prediction": {
         "up_probability_raw_shrunk": 0.3529,
@@ -10776,8 +10776,54 @@
         "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
         "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
       },
-      "outcome": null,
-      "why": [],
+      "outcome": {
+        "actual_return": 0.001563,
+        "direction_correct": false,
+        "evaluated_utc": "2026-12-14T19:11:08.865461+00:00"
+      },
+      "why": [
+        {
+          "why": "Why did the model predict DOWN?",
+          "answer": "Historical nearest-neighbor outcomes and observed momentum/volatility/volume features.",
+          "evidence": {
+            "momentum_15m": 0.000926,
+            "momentum_60m": -0.002722,
+            "volatility": 0.00154,
+            "volume_ratio": 0.095
+          },
+          "status": "mechanism documented"
+        },
+        {
+          "why": "Why did the market actually move this way?",
+          "answer": "Not causally identifiable from OHLCV data alone. Review timestamped order flow, broad markets and news.",
+          "evidence": {
+            "actual_return": 0.001563
+          },
+          "status": "unresolved"
+        },
+        {
+          "why": "Why might market participants have changed their orders?",
+          "answer": "Candidate factors include news surprises, liquidity, hedging, and broader market movement; none is proven here.",
+          "evidence": {
+            "news_headlines_available": 150
+          },
+          "status": "hypotheses"
+        },
+        {
+          "why": "Why did the forecast succeed or fail?",
+          "answer": "Compare observed outcome with frozen forecast; one observation cannot establish a robust explanation.",
+          "evidence": {
+            "direction_correct": false
+          },
+          "status": "requires repeated testing"
+        },
+        {
+          "why": "Why should we trust any inferred lesson?",
+          "answer": "Only if the relationship improves forward out-of-sample accuracy, calibration and cost-adjusted returns.",
+          "evidence": {},
+          "status": "not yet validated"
+        }
+      ],
       "news_snapshot_ids": [
         "b2e27418fec36401",
         "5af371894aa50898",
@@ -10794,38 +10840,66 @@
         "0623abe3c7430be0",
         "fb9d64f2409f751f",
         "015de240a2d5859f"
+      ],
+      "entry_bar_utc": "2026-12-14T17:55:00+00:00",
+      "target_utc": "2026-12-14T18:10:00+00:00"
+    },
+    {
+      "id": "2026-12-14T19:05:00+00:00-h3",
+      "origin_utc": "2026-12-14T19:05:00+00:00",
+      "recorded_utc": "2026-12-14T19:11:08.865461+00:00",
+      "horizon_candles": 3,
+      "entry_price": null,
+      "scoring_version": "forward_v2",
+      "prediction": {
+        "up_probability_raw_shrunk": 0.5,
+        "expected_return": -0.000244,
+        "matches": 30,
+        "direction": "UNCERTAIN",
+        "features": {
+          "momentum_15m": -0.001737,
+          "momentum_60m": 0.001908,
+          "volatility": 0.000927,
+          "volume_ratio": 0.225
+        }
+      },
+      "strategy_context": {
+        "status": "observed_not_predictive",
+        "rsi_14_close": 62.56,
+        "sma_10_close": 638.5256,
+        "sma_20_close": 637.6662,
+        "short_sma_above_long": true,
+        "support_20_prior_closes": 635.19,
+        "resistance_20_prior_closes": 639.575,
+        "close_breakout_above_prior_resistance": false,
+        "close_breakdown_below_prior_support": false,
+        "relative_volume_20": 0.337,
+        "vwap": null,
+        "vwap_note": "Unavailable: close/volume-only feed is insufficient for genuine VWAP.",
+        "interpretation": "Research-only observations. These signals do not affect baseline forecasts."
+      },
+      "outcome": null,
+      "why": [],
+      "news_snapshot_ids": [
+        "b2e27418fec36401",
+        "31e18863216aaacf",
+        "d42db6a7004eac55",
+        "ea52ca2438a30800",
+        "829ae1b8cbb25d00",
+        "68ca5abc62e90548",
+        "d034ecd90ae4d63e",
+        "a7adee4c401efc66",
+        "0ba8d015ff5978db",
+        "8411d247154c53d5",
+        "b923c9994d982f2c",
+        "1a0bc7bc32243744",
+        "0623abe3c7430be0",
+        "fb9d64f2409f751f",
+        "015de240a2d5859f"
       ]
     }
   ],
   "articles": [
-    {
-      "id": "59c44dd65c7527d4",
-      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVU16aGVwdUFfQ2c2amNYOFV5dGUweTVTc2hVak4xZkhxcDREQ3lTZGNOZE8tT19vcE9hTWV4R2NpM3RnQzFHMmg4UG1FQ1VNWHZxTkNYWl9vbThNVXNmdmpiWURaMnNOa2hRekRIajJYY25XLS1JSGtBeFIzMkdiUW9HbHBadVVjSktrRktoV094UzNmXzVKMVNUMWFMWk5mc0VOR2NISWtOSl9zQlE?oc=5",
-      "published": "Fri, 11 Dec 2026 18:20:00 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
-    {
-      "id": "adf1226e472b20c1",
-      "title": "Which of the Top 4 Megacaps Dragged the S&P 500 Down the Most on December 10: Nvidia (NASDAQ:NVDA), Apple (NASDAQ:AAPL), Microsoft (NASDAQ:MSFT) or Alphabet (NASDAQ:GOOGL)? - kalkine.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPbktweXMtcFVwazY0S3U0LVRxalEwZUNZVWZCRXBNOWJKa25Hb3JoWWotcVB3alZrUlNRb29oS2pScTFJRktwRXROdGpqVGViZEF6WERZV0FZYk8zLUdPenNSbExIV1VsNkZVV044UklVZEZ2dTk3MEoxbmwtdzhrMUVkX3VmbXoyUWZ3ZFpUbm9ub1Uwb2c5VUpROE5UZEstWlRCbGFQZTF2M1BTajZDNjVUQ09pd0w2ajg1NklOTGY2aU5ieXdpQUs4NUw3eUlsQ0V0MmRDVzJaVWhUZ1FfYXZCSmktTXo2dmtoWkVZMGNuREg1cGR3NmpxX21BNXVZd0I0eHRBNUxhQWdtclZGTmduVFptb1pvT2xF?oc=5",
-      "published": "Fri, 11 Dec 2026 17:13:00 GMT",
-      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
-    },
-    {
-      "id": "493c554b72e858e1",
-      "title": "The Nasdaq 100's current static PE is 26.22x, at the 45th percentile over the past 36 years; its forward PE is 21.15x, s\u2026 - Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56d0M3OEFtRWhGUmsyR0NjbzI0VFFhbGZjU1lRSzF4b2pwSGFUZ0ZEVjhfWEtZX2gwS3VNMXhaT0NfUlR5UXJpdjh0TFZncjdxZGFr?oc=5",
-      "published": "Thu, 10 Dec 2026 12:30:07 GMT",
-      "topic": "QQQ Nasdaq 100"
-    },
-    {
-      "id": "6bdef02377796b29",
-      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-      "published": "Fri, 11 Dec 2026 18:17:28 GMT",
-      "topic": "Federal Reserve inflation Nasdaq"
-    },
     {
       "id": "19754e0b456aa660",
       "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Globe and Mail",
@@ -11846,6 +11920,34 @@
       "title": "Billionaire Charles Schwab's Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTnNVMkdEcHdpb1NDcG1WdlVlMENVMVFuNzYydnlSM2dSbVRkZjRodHJ0WV9zWkR2MUc4VFYyWmxMZ3labjBZbGlsNmRzMzNtbUlsR25tUGFYU18zQmNBTnZMTGR4aXRuLTlENm9qWGhKTWtsUGJTZ2tRZjk2VVpJbE0ySDNPS2NqeWJZU2dORmV1a2czdXhWeHEzS04yUnhmUTZRbXRxdHY4RUNYZ21FOERQTTBXSnd0MDFVNE9iQnVkaVR3bUlfSkRhLVdrR3J0RW9VemJhNmFzYlZ0UzNGOVh1ZmlNcEJheEdHMVNnT1habkJJeDd3d3FFZnEyLV9RMEczbTBBc2w4QQ?oc=5",
       "published": "Mon, 14 Dec 2026 17:32:00 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "538f4c3358d9752b",
+      "title": "Nasdaq, S&P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOUpMNDJrRm1oOHVvTlQ0TFhrZEJ1YVAwNG9CNm00aDRVakpmME5vbUEyQkRxTGV4ZXh3NFJPYzhnZGVWTG1VSGFOZXBKWkFZVnZfWW9rTFpMUWZtaW5mWVRWQW1oWUh2QjNVamN3bUxwcFk4SGlCUWxaYVJRYmotUVpFb3FjRFJybFpsQ2xiSVhVNWc1ZkFGNVZvdnVmQm1kRUt0UlBNdWY3ckhmR2tycTROQ3BJZW9KVzVQMVhIcmxBSE1qS0ZZNEpjeGROZzFsejNnMHkzNEZtWkdrYW9YalNqemxMU1Fodl9hdW1iZEFyTTJLUE51NjFpWW91dDDSAYQCQVVfeXFMTXBTX2d5VEw0aVJBWjVsUnBJaHZyc2NyV0NuQWk4VS1TNlJfUlFSNlNiZG1lVUJaVUpjTkZJY3pQa3ZRcVVKNzBTcUh4MUkwZURCQUtlVXF1MmlKN3k1NDRTTXNURXM1UFNyNmRDZFprQ3VCaUZDYy1WTXRZTVVZbFpHdXduOU1ka3VQT0lVSE5HTDRkeDBObGNYUXNsak8wVHdsMEVWZmNIb2VDNGh3X2tsWUozVjhpOFVDbGl6UXhTclY2QkZScVVTbUZrSkJyeEw4bkY2azFwbXdSMXFLYVRDdE11V0V2VlJLRWxqeWUwV0YyVkx6amlxQk8xR0NsbDQyaHc?oc=5",
+      "published": "Mon, 14 Dec 2026 18:16:24 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "3b738a20d0be7445",
+      "title": "Nasdaq 100 Faces Rare Bear Signal; Apple Breakdown Could Trigger 6% Drop - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalotV2duenI5UHJfVDF2OWdkcnB4eERHRXRDVktrSVhhd0h5WEdDOTVIUVFWOHZxaGRMNV9ncVBoeEJhODMySFpxR2xualZMcUlwWk8wQnhpWUZWSlFCRmZxSkR1WkVZeDdkbTdjUEc2ajV2TDZKSEJYaXVpb1pDSzZtTlppbzYzVmRR?oc=5",
+      "published": "Mon, 14 Dec 2026 17:30:13 GMT",
+      "topic": "Federal Reserve inflation Nasdaq"
+    },
+    {
+      "id": "744c61f6bc8a59f6",
+      "title": "Billionaire Charles Schwab\u2019s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNzJlUzJrS1Rfc3k0RHM5bGdZTzJTMzZpNjFfQVQ5d19ycW1KVm45NGVxcll4c1R2emdQTHVBVVF4cW5uMFoxWjBxSEFzTnM2VFVvQVNfSS1QNkg5TkUzQnNNeElZQU1MazdmRkp0OTFCakxZQ3pxZTF1Q2E2SnY5LW1ZZTd1T3ZmOVpfWXRaekFqc3gtMldjOHhTMGFDRHh4d2R1c1hMejBtQm95OGVod0JVdlljVUdyMF9WN2JBRFdpWDZ2OGRNekZuLUpuMlVkbVV4ejl6OVdweEQyYlhCMG0xU3J1SjdtYWJ4VG5iZFp6d0FRT19BRFRQMmJLalh3am5hamRsNHRjODhURnlrVWFuTUJCQmhpVHlnTVRyUWhxd2lyM0NXNlE2V05mc2t1M01ISlo2d1dLNjc0MERn?oc=5",
+      "published": "Mon, 14 Dec 2026 17:48:04 GMT",
+      "topic": "Nvidia Microsoft Apple earnings Nasdaq"
+    },
+    {
+      "id": "1383a999c7eca533",
+      "title": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajhWNTBTaUFZal85Y3dHN1BwQ3EtSThhUUxQU05obmhzUjZrTTdUSy1iZ043R01kOEFEVS1PYm9mNmJwbFltQ2NKZ3RoQ1dxbHdWSXM5N0lUa2JQTUNsR1VlWC10MmJ1MkttcnNfa0NQNFlUZG10Z3pMMDg3dmVjUXdiTEVoMFp6eFUxNmRRM1hELUJ5bGFQU2FaemFGSGhHcnoxYUl6YmEzcDB0RnowZC14T1JGaENadWJYR25NVDBmaGFPYlE?oc=5",
+      "published": "Mon, 14 Dec 2026 18:45:02 GMT",
       "topic": "Nvidia Microsoft Apple earnings Nasdaq"
     }
   ],
@@ -13609,22 +13711,102 @@
       "time": "2026-12-14T17:45:00+00:00",
       "close": 637.6298,
       "volume": 318462
+    },
+    {
+      "time": "2026-12-14T17:50:00+00:00",
+      "close": 636.62,
+      "volume": 159210
+    },
+    {
+      "time": "2026-12-14T17:55:00+00:00",
+      "close": 636.046,
+      "volume": 289402
+    },
+    {
+      "time": "2026-12-14T18:00:00+00:00",
+      "close": 635.7846,
+      "volume": 186739
+    },
+    {
+      "time": "2026-12-14T18:05:00+00:00",
+      "close": 636.815,
+      "volume": 201837
+    },
+    {
+      "time": "2026-12-14T18:10:00+00:00",
+      "close": 637.04,
+      "volume": 296511
+    },
+    {
+      "time": "2026-12-14T18:15:00+00:00",
+      "close": 636.28,
+      "volume": 162249
+    },
+    {
+      "time": "2026-12-14T18:20:00+00:00",
+      "close": 636.86,
+      "volume": 224989
+    },
+    {
+      "time": "2026-12-14T18:25:00+00:00",
+      "close": 637.49,
+      "volume": 252523
+    },
+    {
+      "time": "2026-12-14T18:30:00+00:00",
+      "close": 638.39,
+      "volume": 429269
+    },
+    {
+      "time": "2026-12-14T18:35:00+00:00",
+      "close": 638.8811,
+      "volume": 378208
+    },
+    {
+      "time": "2026-12-14T18:40:00+00:00",
+      "close": 639.575,
+      "volume": 401783
+    },
+    {
+      "time": "2026-12-14T18:45:00+00:00",
+      "close": 639.42,
+      "volume": 217126
+    },
+    {
+      "time": "2026-12-14T18:50:00+00:00",
+      "close": 639.14,
+      "volume": 405942
+    },
+    {
+      "time": "2026-12-14T18:55:00+00:00",
+      "close": 638.54,
+      "volume": 25554336
+    },
+    {
+      "time": "2026-12-14T19:00:00+00:00",
+      "close": 638.93,
+      "volume": 252733
+    },
+    {
+      "time": "2026-12-14T19:05:00+00:00",
+      "close": 638.03,
+      "volume": 538422
     }
   ],
   "status": {
-    "updated_utc": "2026-12-14T17:54:32.121036+00:00",
+    "updated_utc": "2026-12-14T19:11:08.865461+00:00",
     "market": "ok",
     "news": "ok",
     "warnings": [
       "Research prototype. Not live execution, not financial advice.",
       "Public free feeds can be delayed, incomplete or unavailable."
     ],
-    "last_candle_utc": "2026-12-14T17:45:00+00:00",
-    "last_price_usd": 637.6298
+    "last_candle_utc": "2026-12-14T19:05:00+00:00",
+    "last_price_usd": 638.03
   },
   "metrics": {
-    "evaluated_directional": 69,
-    "direction_accuracy": 0.464,
+    "evaluated_directional": 70,
+    "direction_accuracy": 0.457,
     "note": "Exploratory, overlapping forecasts; NOT a valid independent out-of-sample backtest."
   }
 }
